@@ -1,0 +1,2500 @@
+{
+"cases": [
+{
+"case": "147:o2:125",
+"touched": true,
+"order": true,
+"bg_only": false,
+"order_any": true
+},
+{
+"case": "147:o2:166",
+"touched": true,
+"order": true,
+"bg_only": false,
+"order_any": true
+},
+{
+"case": "147:o2:545",
+"touched": true,
+"order": true,
+"bg_only": false,
+"order_any": true
+},
+{
+"case": "147:o2:559",
+"touched": true,
+"order": true,
+"bg_only": false,
+"order_any": true
+},
+{
+"case": "147:o2:809",
+"touched": true,
+"order": true,
+"bg_only": false,
+"order_any": true
+},
+{
+"case": "147:o2:821",
+"touched": true,
+"order": true,
+"bg_only": false,
+"order_any": true
+},
+{
+"case": "147:o2:1082",
+"touched": true,
+"order": true,
+"bg_only": true,
+"order_any": true
+},
+{
+"case": "147:o2:1233",
+"touched": true,
+"order": true,
+"bg_only": false,
+"order_any": true
+},
+{
+"case": "147:o2:1366",
+"touched": true,
+"order": true,
+"bg_only": false,
+"order_any": true
+},
+{
+"case": "201:o2:39",
+"touched": true,
+"order": true,
+"bg_only": false,
+"order_any": true
+},
+{
+"case": "201:o2:58",
+"touched": true,
+"order": true,
+"bg_only": false,
+"order_any": true
+},
+{
+"case": "201:o2:775",
+"touched": true,
+"order": true,
+"bg_only": false,
+"order_any": true
+},
+{
+"case": "201:o2:831",
+"touched": true,
+"order": true,
+"bg_only": false,
+"order_any": true
+},
+{
+"case": "201:o2:1116",
+"touched": true,
+"order": true,
+"bg_only": false,
+"order_any": true
+},
+{
+"case": "201:o2:1187",
+"touched": true,
+"order": true,
+"bg_only": false,
+"order_any": true
+},
+{
+"case": "201:o2:1219",
+"touched": true,
+"order": true,
+"bg_only": false,
+"order_any": true
+},
+{
+"case": "201:o2:1331",
+"touched": true,
+"order": true,
+"bg_only": true,
+"order_any": true
+},
+{
+"case": "201:o2:1346",
+"touched": true,
+"order": true,
+"bg_only": true,
+"order_any": true
+},
+{
+"case": "22s:o2:146",
+"touched": true,
+"order": true,
+"bg_only": true,
+"order_any": true
+},
+{
+"case": "22s:o2:401",
+"touched": true,
+"order": true,
+"bg_only": false,
+"order_any": true
+},
+{
+"case": "22s:o2:798",
+"touched": true,
+"order": true,
+"bg_only": false,
+"order_any": true
+},
+{
+"case": "22s:o2:914",
+"touched": true,
+"order": true,
+"bg_only": false,
+"order_any": true
+},
+{
+"case": "22s:o2:996",
+"touched": true,
+"order": true,
+"bg_only": false,
+"order_any": true
+},
+{
+"case": "22s:o2:1021",
+"touched": true,
+"order": true,
+"bg_only": false,
+"order_any": true
+},
+{
+"case": "22s:o2:1119",
+"touched": true,
+"order": true,
+"bg_only": false,
+"order_any": true
+},
+{
+"case": "22s:o2:1271",
+"touched": true,
+"order": true,
+"bg_only": false,
+"order_any": true
+},
+{
+"case": "22s:o2:1376",
+"touched": true,
+"order": true,
+"bg_only": false,
+"order_any": true
+},
+{
+"case": "26s:o2:247",
+"touched": true,
+"order": true,
+"bg_only": false,
+"order_any": true
+},
+{
+"case": "26s:o2:303",
+"touched": true,
+"order": true,
+"bg_only": false,
+"order_any": true
+},
+{
+"case": "26s:o2:424",
+"touched": true,
+"order": true,
+"bg_only": false,
+"order_any": true
+},
+{
+"case": "26s:o2:452",
+"touched": true,
+"order": true,
+"bg_only": false,
+"order_any": true
+},
+{
+"case": "26s:o2:523",
+"touched": true,
+"order": true,
+"bg_only": false,
+"order_any": true
+},
+{
+"case": "26s:o2:1008",
+"touched": true,
+"order": true,
+"bg_only": false,
+"order_any": true
+},
+{
+"case": "26s:o2:1045",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": true
+},
+{
+"case": "26s:o2:1263",
+"touched": true,
+"order": true,
+"bg_only": false,
+"order_any": true
+},
+{
+"case": "26s:o2:1268",
+"touched": true,
+"order": true,
+"bg_only": false,
+"order_any": true
+},
+{
+"case": "58s:o2:223",
+"touched": true,
+"order": true,
+"bg_only": false,
+"order_any": true
+},
+{
+"case": "58s:o2:404",
+"touched": true,
+"order": true,
+"bg_only": false,
+"order_any": true
+},
+{
+"case": "58s:o2:520",
+"touched": true,
+"order": true,
+"bg_only": false,
+"order_any": true
+},
+{
+"case": "58s:o2:671",
+"touched": true,
+"order": true,
+"bg_only": false,
+"order_any": true
+},
+{
+"case": "58s:o2:691",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "58s:o2:776",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "58s:o2:1146",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "58s:o2:1300",
+"touched": true,
+"order": true,
+"bg_only": false,
+"order_any": true
+},
+{
+"case": "82s:o2:126",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": true
+},
+{
+"case": "82s:o2:246",
+"touched": true,
+"order": true,
+"bg_only": false,
+"order_any": true
+},
+{
+"case": "82s:o2:416",
+"touched": true,
+"order": true,
+"bg_only": false,
+"order_any": true
+},
+{
+"case": "82s:o2:504",
+"touched": true,
+"order": true,
+"bg_only": false,
+"order_any": true
+},
+{
+"case": "82s:o2:634",
+"touched": true,
+"order": true,
+"bg_only": false,
+"order_any": true
+},
+{
+"case": "82s:o2:862",
+"touched": true,
+"order": true,
+"bg_only": false,
+"order_any": true
+},
+{
+"case": "82s:o2:910",
+"touched": true,
+"order": true,
+"bg_only": false,
+"order_any": true
+},
+{
+"case": "82s:o2:1071",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "114s:o2:43",
+"touched": true,
+"order": true,
+"bg_only": true,
+"order_any": true
+},
+{
+"case": "114s:o2:191",
+"touched": true,
+"order": true,
+"bg_only": false,
+"order_any": true
+},
+{
+"case": "114s:o2:272",
+"touched": true,
+"order": true,
+"bg_only": false,
+"order_any": true
+},
+{
+"case": "114s:o2:706",
+"touched": true,
+"order": true,
+"bg_only": false,
+"order_any": true
+},
+{
+"case": "114s:o2:930",
+"touched": true,
+"order": true,
+"bg_only": false,
+"order_any": true
+},
+{
+"case": "114s:o2:953",
+"touched": true,
+"order": true,
+"bg_only": true,
+"order_any": true
+},
+{
+"case": "114s:o2:964",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "114s:o2:1308",
+"touched": true,
+"order": true,
+"bg_only": false,
+"order_any": true
+},
+{
+"case": "5:o2:5",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "5:o2:10",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "5:o2:44",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "5:o2:50",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "5:o2:55",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "5:o2:57",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "5:o2:65",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "5:o2:71",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "5:o2:77",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "5:o2:91",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "5:o2:92",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "5:o2:107",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "5:o2:130",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "5:o2:146",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "5:o2:148",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "5:o2:166",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "5:o2:180",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "5:o2:185",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "5:o2:192",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "5:o2:200",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "5:o2:213",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "5:o2:220",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "5:o2:222",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "5:o2:224",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "5:o2:228",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "5:o2:230",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "5:o2:237",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "5:o2:238",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "5:o2:265",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "5:o2:283",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "5:o2:290",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "5:o2:292",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "5:o2:294",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "5:o2:299",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "5:o2:303",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "5:o2:312",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "5:o2:314",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "5:o2:322",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "5:o2:323",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "5:o2:329",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "5:o2:332",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "5:o2:335",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "5:o2:336",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "5:o2:345",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "5:o2:346",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "5:o2:351",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "5:o2:356",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "5:o2:361",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "5:o2:366",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "5:o2:373",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "5:o2:380",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "5:o2:387",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "5:o2:434",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "5:o2:440",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "5:o2:451",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "5:o2:459",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "5:o2:463",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "5:o2:470",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "5:o2:494",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "5:o2:503",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "5:o2:513",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "5:o2:520",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "5:o2:522",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "5:o2:523",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "5:o2:524",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "5:o2:531",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "5:o2:541",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "5:o2:543",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "5:o2:544",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "5:o2:546",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "5:o2:549",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "5:o2:561",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "5:o2:567",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "5:o2:575",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "5:o2:576",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "5:o2:581",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "5:o2:592",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "5:o2:599",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "5:o2:601",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "5:o2:605",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "5:o2:606",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "5:o2:608",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "5:o2:610",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "5:o2:618",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "5:o2:621",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "5:o2:626",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "5:o2:636",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "5:o2:657",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "5:o2:660",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "5:o2:664",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "5:o2:675",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "5:o2:682",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "5:o2:697",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "5:o2:704",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "5:o2:721",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "5:o2:734",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "5:o2:742",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "5:o2:762",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "5:o2:765",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "5:o2:775",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "250c:o2:2",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "250c:o2:4",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "250c:o2:10",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "250c:o2:12",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "250c:o2:23",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "250c:o2:33",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "250c:o2:46",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "250c:o2:54",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "250c:o2:59",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "250c:o2:64",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "250c:o2:76",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "250c:o2:89",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "250c:o2:103",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "250c:o2:113",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "250c:o2:114",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "250c:o2:128",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "250c:o2:134",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "250c:o2:145",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "250c:o2:146",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "250c:o2:157",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "250c:o2:168",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "250c:o2:192",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "250c:o2:246",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "250c:o2:272",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "250c:o2:273",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "250c:o2:275",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "250c:o2:277",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "250c:o2:279",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "250c:o2:291",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "250c:o2:293",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "250c:o2:297",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "250c:o2:298",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "250c:o2:299",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "250c:o2:300",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "250c:o2:319",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "250c:o2:326",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "250c:o2:333",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "250c:o2:337",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "250c:o2:345",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "250c:o2:353",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "250c:o2:360",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "250c:o2:363",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "250c:o2:364",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "250c:o2:372",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "250c:o2:380",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "250c:o2:386",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "250c:o2:388",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "250c:o2:395",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "250c:o2:401",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "250c:o2:403",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "250c:o2:407",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "250c:o2:409",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "250c:o2:412",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "250c:o2:421",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "250c:o2:430",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "250c:o2:435",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "250c:o2:436",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "250c:o2:447",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "250c:o2:448",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "250c:o2:452",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "250c:o2:467",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "250c:o2:471",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "250c:o2:472",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "250c:o2:476",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "250c:o2:485",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "250c:o2:493",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "250c:o2:496",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "250c:o2:503",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "250c:o2:510",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "250c:o2:524",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "250c:o2:541",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "250c:o2:544",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "250c:o2:547",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "250c:o2:563",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "250c:o2:564",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "250c:o2:580",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "250c:o2:590",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "250c:o2:600",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "250c:o2:601",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "250c:o2:604",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "250c:o2:606",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "250c:o2:625",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "250c:o2:628",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "250c:o2:632",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "250c:o2:637",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "250c:o2:639",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "250c:o2:644",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "250c:o2:647",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "250c:o2:666",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "250c:o2:670",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "250c:o2:677",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "250c:o2:679",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "250c:o2:684",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "250c:o2:702",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "250c:o2:711",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "250c:o2:712",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "250c:o2:721",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "250c:o2:734",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "250c:o2:761",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "250c:o2:770",
+"touched": true,
+"order": false,
+"bg_only": false,
+"order_any": false
+},
+{
+"case": "114s:o3:28",
+"touched": true,
+"order": true,
+"bg_only": true,
+"timing_ok": true,
+"readback_any": true,
+"readback_by_gamma": {
+"3badee7e2a5e8c71": true,
+"8a4e0700eecc2aa7": true,
+"9a78ce2e73ee2a22": true,
+"9b8d15ab379607d2": true,
+"b178a94d741fe5f7": true,
+"e2e524c81ab850d9": true
+}
+},
+{
+"case": "114s:o3:41",
+"touched": true,
+"order": true,
+"bg_only": true,
+"timing_ok": true,
+"readback_any": true,
+"readback_by_gamma": {
+"1e964cc3dd68d21b": true,
+"370c080387c7805c": true,
+"77734fbbbe1bbff2": true,
+"8c17e1058f6f258f": true,
+"98161830a220176e": true,
+"9b006c482f5a6ff3": true
+}
+},
+{
+"case": "114s:o3:52",
+"touched": true,
+"order": true,
+"bg_only": true,
+"timing_ok": true,
+"readback_any": true,
+"readback_by_gamma": {
+"1e964cc3dd68d21b": false,
+"370c080387c7805c": true,
+"77734fbbbe1bbff2": false,
+"8c17e1058f6f258f": false,
+"98161830a220176e": true,
+"9b006c482f5a6ff3": true
+}
+},
+{
+"case": "147:o3:61",
+"touched": true,
+"order": true,
+"bg_only": true,
+"timing_ok": true,
+"readback_any": true,
+"readback_by_gamma": {
+"243a441487098b65": false,
+"3e8b08f03ea9f994": false,
+"47bcafea985e870e": true,
+"705111c5337a3bf9": true,
+"83f36e3f8f4ea493": false,
+"93aa09d988324fbf": false,
+"c92d1038871261b3": false,
+"d7a3ed33c419c32d": false
+}
+},
+{
+"case": "147:o3:62",
+"touched": true,
+"order": true,
+"bg_only": true,
+"timing_ok": true,
+"readback_any": true,
+"readback_by_gamma": {
+"243a441487098b65": false,
+"3e8b08f03ea9f994": false,
+"47bcafea985e870e": true,
+"705111c5337a3bf9": true,
+"83f36e3f8f4ea493": false,
+"93aa09d988324fbf": false,
+"c92d1038871261b3": false,
+"d7a3ed33c419c32d": false
+}
+},
+{
+"case": "147:o3:67",
+"touched": true,
+"order": true,
+"bg_only": true,
+"timing_ok": true,
+"readback_any": true,
+"readback_by_gamma": {
+"243a441487098b65": false,
+"3e8b08f03ea9f994": false,
+"47bcafea985e870e": false,
+"705111c5337a3bf9": false,
+"83f36e3f8f4ea493": false,
+"93aa09d988324fbf": true,
+"c92d1038871261b3": true,
+"d7a3ed33c419c32d": true
+}
+},
+{
+"case": "147:o3:70",
+"touched": true,
+"order": true,
+"bg_only": true,
+"timing_ok": true,
+"readback_any": true,
+"readback_by_gamma": {
+"243a441487098b65": true,
+"3e8b08f03ea9f994": true,
+"47bcafea985e870e": true,
+"705111c5337a3bf9": true,
+"83f36e3f8f4ea493": false,
+"93aa09d988324fbf": true,
+"c92d1038871261b3": true,
+"d7a3ed33c419c32d": true
+}
+},
+{
+"case": "147:o3:78",
+"touched": true,
+"order": true,
+"bg_only": true,
+"timing_ok": true,
+"readback_any": true,
+"readback_by_gamma": {
+"243a441487098b65": false,
+"3e8b08f03ea9f994": false,
+"47bcafea985e870e": true,
+"705111c5337a3bf9": true,
+"83f36e3f8f4ea493": false,
+"93aa09d988324fbf": false,
+"c92d1038871261b3": true,
+"d7a3ed33c419c32d": true
+}
+},
+{
+"case": "147:o3:82",
+"touched": true,
+"order": true,
+"bg_only": true,
+"timing_ok": true,
+"readback_any": true,
+"readback_by_gamma": {
+"243a441487098b65": true,
+"3e8b08f03ea9f994": false,
+"47bcafea985e870e": false,
+"705111c5337a3bf9": true,
+"83f36e3f8f4ea493": false,
+"93aa09d988324fbf": false,
+"c92d1038871261b3": false,
+"d7a3ed33c419c32d": true
+}
+},
+{
+"case": "147:o3:125",
+"touched": true,
+"order": true,
+"bg_only": true,
+"timing_ok": true,
+"readback_any": true,
+"readback_by_gamma": {
+"01bbea446b4ffd31": true,
+"038ea41ba4410a2a": false,
+"03cad63af1792b3c": false,
+"119f3142bd09f680": true,
+"26fa2982b7483a1c": false,
+"32de69c415970dec": true,
+"771955dbbbaadd08": false,
+"a8ae71e7e9551d58": false
+}
+},
+{
+"case": "147:o3:146",
+"touched": true,
+"order": true,
+"bg_only": true,
+"timing_ok": true,
+"readback_any": true,
+"readback_by_gamma": {
+"243a441487098b65": true,
+"3e8b08f03ea9f994": true,
+"47bcafea985e870e": false,
+"705111c5337a3bf9": false,
+"83f36e3f8f4ea493": false,
+"93aa09d988324fbf": false,
+"c92d1038871261b3": true,
+"d7a3ed33c419c32d": true
+}
+},
+{
+"case": "147:o3:161",
+"touched": true,
+"order": true,
+"bg_only": true,
+"timing_ok": true,
+"readback_any": true,
+"readback_by_gamma": {
+"01bbea446b4ffd31": true,
+"038ea41ba4410a2a": false,
+"03cad63af1792b3c": false,
+"119f3142bd09f680": false,
+"26fa2982b7483a1c": false,
+"32de69c415970dec": false,
+"771955dbbbaadd08": false,
+"a8ae71e7e9551d58": false
+}
+},
+{
+"case": "147:o3:178",
+"touched": true,
+"order": true,
+"bg_only": true,
+"timing_ok": true,
+"readback_any": true,
+"readback_by_gamma": {
+"01bbea446b4ffd31": true,
+"038ea41ba4410a2a": false,
+"03cad63af1792b3c": false,
+"119f3142bd09f680": true,
+"26fa2982b7483a1c": false,
+"32de69c415970dec": false,
+"771955dbbbaadd08": false,
+"a8ae71e7e9551d58": false
+}
+},
+{
+"case": "201:o3:205",
+"touched": true,
+"order": true,
+"bg_only": true,
+"timing_ok": true,
+"readback_any": true,
+"readback_by_gamma": {
+"04904d95c0211a57": true,
+"79364d2b083fbf66": false,
+"877fbb754df8f62f": true,
+"8cf164010dab68ae": true,
+"9f2ec1060c591fdf": false,
+"affb8069d9a17fce": false,
+"c9ac7214e7ce14b7": true,
+"ddcde0b80b338025": true
+}
+},
+{
+"case": "201:o3:222",
+"touched": true,
+"order": true,
+"bg_only": true,
+"timing_ok": true,
+"readback_any": true,
+"readback_by_gamma": {
+"04904d95c0211a57": true,
+"79364d2b083fbf66": true,
+"877fbb754df8f62f": false,
+"8cf164010dab68ae": true,
+"9f2ec1060c591fdf": true,
+"affb8069d9a17fce": true,
+"c9ac7214e7ce14b7": true,
+"ddcde0b80b338025": true
+}
+},
+{
+"case": "201:o3:240",
+"touched": true,
+"order": true,
+"bg_only": true,
+"timing_ok": true,
+"readback_any": true,
+"readback_by_gamma": {
+"1476cbf5e5a0bba7": true,
+"379ed2c686a60eed": true,
+"46691cd20d39bcfb": true,
+"6f437681fdd38d41": true,
+"8e40a74f6042735e": true,
+"98635cb9d8bd9d49": false,
+"c5579cda57fb2433": true,
+"f1580d10eff137db": false
+}
+},
+{
+"case": "201:o3:265",
+"touched": true,
+"order": true,
+"bg_only": true,
+"timing_ok": true,
+"readback_any": true,
+"readback_by_gamma": {
+"1476cbf5e5a0bba7": true,
+"379ed2c686a60eed": false,
+"46691cd20d39bcfb": true,
+"6f437681fdd38d41": false,
+"8e40a74f6042735e": false,
+"98635cb9d8bd9d49": false,
+"c5579cda57fb2433": false,
+"f1580d10eff137db": false
+}
+},
+{
+"case": "22s:o3:283",
+"touched": true,
+"order": true,
+"bg_only": true,
+"timing_ok": true,
+"readback_any": true,
+"readback_by_gamma": {
+"12ce5fd2029a80d7": true,
+"877301fe9d494f2a": false,
+"89afee098ba732ce": true
+}
+},
+{
+"case": "22s:o3:284",
+"touched": true,
+"order": true,
+"bg_only": true,
+"timing_ok": true,
+"readback_any": true,
+"readback_by_gamma": {
+"12ce5fd2029a80d7": true,
+"877301fe9d494f2a": false,
+"89afee098ba732ce": true
+}
+},
+{
+"case": "22s:o3:302",
+"touched": true,
+"order": true,
+"bg_only": true,
+"timing_ok": true,
+"readback_any": true,
+"readback_by_gamma": {
+"12ce5fd2029a80d7": true,
+"877301fe9d494f2a": true,
+"89afee098ba732ce": true
+}
+},
+{
+"case": "22s:o3:340",
+"touched": true,
+"order": true,
+"bg_only": true,
+"timing_ok": true,
+"readback_any": true,
+"readback_by_gamma": {
+"12ce5fd2029a80d7": false,
+"877301fe9d494f2a": false,
+"89afee098ba732ce": true
+}
+},
+{
+"case": "22s:o3:344",
+"touched": true,
+"order": true,
+"bg_only": true,
+"timing_ok": true,
+"readback_any": true,
+"readback_by_gamma": {
+"3e730c1e96d88047": false,
+"6bde34b678be6ee9": false,
+"b33f0748247d379e": true
+}
+},
+{
+"case": "22s:o3:345",
+"touched": true,
+"order": true,
+"bg_only": true,
+"timing_ok": true,
+"readback_any": true,
+"readback_by_gamma": {
+"3e730c1e96d88047": true,
+"6bde34b678be6ee9": false,
+"b33f0748247d379e": false
+}
+},
+{
+"case": "22s:o3:352",
+"touched": true,
+"order": true,
+"bg_only": true,
+"timing_ok": true,
+"readback_any": true,
+"readback_by_gamma": {
+"3e730c1e96d88047": false,
+"6bde34b678be6ee9": false,
+"b33f0748247d379e": true
+}
+},
+{
+"case": "22s:o3:369",
+"touched": true,
+"order": true,
+"bg_only": true,
+"timing_ok": true,
+"readback_any": true,
+"readback_by_gamma": {
+"3e730c1e96d88047": true,
+"6bde34b678be6ee9": false,
+"b33f0748247d379e": false
+}
+},
+{
+"case": "22s:o3:371",
+"touched": true,
+"order": true,
+"bg_only": true,
+"timing_ok": true,
+"readback_any": true,
+"readback_by_gamma": {
+"3e730c1e96d88047": true,
+"6bde34b678be6ee9": false,
+"b33f0748247d379e": false
+}
+},
+{
+"case": "22s:o3:378",
+"touched": true,
+"order": true,
+"bg_only": true,
+"timing_ok": true,
+"readback_any": true,
+"readback_by_gamma": {
+"3e730c1e96d88047": true,
+"6bde34b678be6ee9": false,
+"b33f0748247d379e": false
+}
+},
+{
+"case": "22s:o3:382",
+"touched": true,
+"order": true,
+"bg_only": true,
+"timing_ok": true,
+"readback_any": true,
+"readback_by_gamma": {
+"3e730c1e96d88047": true,
+"6bde34b678be6ee9": false,
+"b33f0748247d379e": false
+}
+},
+{
+"case": "22s:o3:395",
+"touched": true,
+"order": true,
+"bg_only": true,
+"timing_ok": true,
+"readback_any": true,
+"readback_by_gamma": {
+"3e730c1e96d88047": true,
+"6bde34b678be6ee9": false,
+"b33f0748247d379e": false
+}
+},
+{
+"case": "22s:o3:438",
+"touched": true,
+"order": true,
+"bg_only": true,
+"timing_ok": true,
+"readback_any": true,
+"readback_by_gamma": {
+"12ce5fd2029a80d7": false,
+"877301fe9d494f2a": false,
+"89afee098ba732ce": true
+}
+},
+{
+"case": "26s:o3:450",
+"touched": true,
+"order": true,
+"bg_only": true,
+"timing_ok": true,
+"readback_any": true,
+"readback_by_gamma": {
+"33562ea1d0952f14": true,
+"3badee7e2a5e8c71": true,
+"5f0dfa8cd4cf6f6f": true,
+"66ec809f08563397": true,
+"84528b1fb5729c76": false,
+"8a4e0700eecc2aa7": true,
+"95c796fa02a97ea1": true,
+"9a78ce2e73ee2a22": true,
+"9b8d15ab379607d2": true,
+"b178a94d741fe5f7": true,
+"cf6161058d250bcd": true,
+"db2617222614ab9a": true,
+"e2e524c81ab850d9": true
+}
+},
+{
+"case": "26s:o3:451",
+"touched": true,
+"order": true,
+"bg_only": true,
+"timing_ok": true,
+"readback_any": true,
+"readback_by_gamma": {
+"33562ea1d0952f14": false,
+"3badee7e2a5e8c71": false,
+"5f0dfa8cd4cf6f6f": true,
+"66ec809f08563397": true,
+"84528b1fb5729c76": false,
+"8a4e0700eecc2aa7": false,
+"95c796fa02a97ea1": true,
+"9a78ce2e73ee2a22": true,
+"9b8d15ab379607d2": true,
+"b178a94d741fe5f7": true,
+"cf6161058d250bcd": false,
+"db2617222614ab9a": false,
+"e2e524c81ab850d9": true
+}
+},
+{
+"case": "58s:o3:480",
+"touched": true,
+"order": true,
+"bg_only": true,
+"timing_ok": true,
+"readback_any": true,
+"readback_by_gamma": {
+"3badee7e2a5e8c71": false,
+"8a4e0700eecc2aa7": true,
+"9a78ce2e73ee2a22": false,
+"9b8d15ab379607d2": false,
+"b178a94d741fe5f7": false,
+"e2e524c81ab850d9": true
+}
+},
+{
+"case": "58s:o3:493",
+"touched": true,
+"order": true,
+"bg_only": true,
+"timing_ok": true,
+"readback_any": true,
+"readback_by_gamma": {
+"3badee7e2a5e8c71": false,
+"8a4e0700eecc2aa7": false,
+"9a78ce2e73ee2a22": true,
+"9b8d15ab379607d2": false,
+"b178a94d741fe5f7": false,
+"e2e524c81ab850d9": true
+}
+},
+{
+"case": "58s:o3:496",
+"touched": true,
+"order": true,
+"bg_only": true,
+"timing_ok": true,
+"readback_any": true,
+"readback_by_gamma": {
+"3badee7e2a5e8c71": false,
+"8a4e0700eecc2aa7": false,
+"9a78ce2e73ee2a22": true,
+"9b8d15ab379607d2": false,
+"b178a94d741fe5f7": false,
+"e2e524c81ab850d9": true
+}
+},
+{
+"case": "58s:o3:506",
+"touched": true,
+"order": true,
+"bg_only": true,
+"timing_ok": true,
+"readback_any": true,
+"readback_by_gamma": {
+"1e964cc3dd68d21b": true,
+"370c080387c7805c": true,
+"77734fbbbe1bbff2": true,
+"8c17e1058f6f258f": true,
+"98161830a220176e": true,
+"9b006c482f5a6ff3": true
+}
+},
+{
+"case": "58s:o3:520",
+"touched": true,
+"order": true,
+"bg_only": true,
+"timing_ok": true,
+"readback_any": true,
+"readback_by_gamma": {
+"1e964cc3dd68d21b": true,
+"370c080387c7805c": true,
+"77734fbbbe1bbff2": true,
+"8c17e1058f6f258f": true,
+"98161830a220176e": true,
+"9b006c482f5a6ff3": true
+}
+},
+{
+"case": "58s:o3:522",
+"touched": true,
+"order": true,
+"bg_only": true,
+"timing_ok": true,
+"readback_any": true,
+"readback_by_gamma": {
+"1e964cc3dd68d21b": true,
+"370c080387c7805c": true,
+"77734fbbbe1bbff2": true,
+"8c17e1058f6f258f": true,
+"98161830a220176e": true,
+"9b006c482f5a6ff3": true
+}
+},
+{
+"case": "58s:o3:524",
+"touched": true,
+"order": true,
+"bg_only": true,
+"timing_ok": true,
+"readback_any": true,
+"readback_by_gamma": {
+"1e964cc3dd68d21b": true,
+"370c080387c7805c": true,
+"77734fbbbe1bbff2": true,
+"8c17e1058f6f258f": true,
+"98161830a220176e": true,
+"9b006c482f5a6ff3": true
+}
+},
+{
+"case": "82s:o3:545",
+"touched": true,
+"order": true,
+"bg_only": true,
+"timing_ok": true,
+"readback_any": true,
+"readback_by_gamma": {
+"33562ea1d0952f14": false,
+"3badee7e2a5e8c71": true,
+"5f0dfa8cd4cf6f6f": true,
+"66ec809f08563397": true,
+"84528b1fb5729c76": true,
+"8a4e0700eecc2aa7": false,
+"95c796fa02a97ea1": true,
+"9a78ce2e73ee2a22": true,
+"9b8d15ab379607d2": true,
+"b178a94d741fe5f7": true,
+"cf6161058d250bcd": true,
+"db2617222614ab9a": true,
+"e2e524c81ab850d9": true
+}
+}
+],
+"elasticity": {
+"b250": {
+"elastic": 200,
+"n_el": 200
+},
+"b254": {
+"elastic": 200,
+"n_el": 200
+},
+"b242": {
+"elastic": 37,
+"n_el": 200
+},
+"b123": {
+"elastic": 2,
+"n_el": 200
+},
+"b146": {
+"elastic": 146,
+"n_el": 200
+},
+"b222": {
+"elastic": 152,
+"n_el": 200
+}
+}
+}
