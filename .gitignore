@@ -19,3 +19,19 @@ output/**/*.png
 data/*.db-wal
 data/*.db-shm
 data/*.db-journal
+
+# Prior-art search cache (scripts/prior_art.py); reports and records are tracked.
+prior_art/cache/
+prior_art/cron.log
+prior_art/.prior_art_env
+
+# Regenerable run checkpoints and the two very large stored outputs (kept on the Mac, not in git)
+output/minimal_realization/*/jobs/
+output/minimal_realization/MIR-REVERSIBLE-ORDER-001/results.json
+output/minimal_realization/MIR-REVERSIBLE-ORDER-002/results.json
+# LaTeX build leftovers, the built submission zip, and a duplicate of docs/paper's journal template
+shadow_paper/complex_systems/*.aux
+shadow_paper/complex_systems/*.log
+shadow_paper/complex_systems/*.out
+shadow_paper/complex_systems/*_submission.zip
+shadow_paper/cs_template/

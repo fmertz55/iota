@@ -1,0 +1,296 @@
+# Prior-art targets for scripts/prior_art.py
+#
+# A target is something we might claim. Each is ranked against the WHOLE cached pool, so a paper
+# found while searching for one target still surfaces for every other target it resembles.
+#
+# Rules (docs/literature/README.md): queries use ordinary field terms, never IOTA / ICP / shadow-as-jargon.
+# Seeds are papers we already know are close; the tool resolves them (title, DOI or arXiv id), reports
+# any it cannot resolve, and `snowball` pulls one hop of references and citers around each.
+# Seeds given by title are resolved at run time and checked by title match; a seed reported as
+# "unresolved" or "uncertain" needs a look, not trust.
+#
+# Statement = what we would claim, in plain words. This is the text candidates are ranked against,
+# so write it the way the competing paper's abstract would be written.
+
+settings:
+  sources: [openalex, s2, arxiv]
+  results_per_query: 50
+  snowball_per_direction: 100
+  report_top: 25
+  gate_top: 10          # the top N not-yet-cited candidates of a gated target must carry a verdict
+
+targets:
+
+  - id: SHADOW
+    title: Interaction records that outlive their carriers in reversible second-order cellular automata
+    gate: true
+    statement: >
+      In reversible second-order cellular automata, colliding particles (gliders) leave a persistent
+      record of their interaction in the background lattice after the particles themselves have left.
+      The background alone carries the full information about the collision; a later probe particle
+      can read it out, and probes of the wrong type pass through without coupling to it. The record
+      propagates no faster than the lattice light cone and can be partly carried away by outgoing particles.
+    context: >
+      Domains, domain walls and particles; collision products; information storage in the background;
+      memory of collisions; reversible computation; conservation; soliton phase shifts.
+    queries:
+      - second-order reversible cellular automata particles collisions
+      - information stored in the background of a cellular automaton after glider collisions
+      - collision memory persistent background cellular automaton
+      - domain walls particles cellular automata computational mechanics
+      - glider collision products debris cellular automata
+      - reversible cellular automaton information conservation particles
+      - soliton cellular automaton collision phase shift
+      - box-ball system soliton scattering
+      - readout of stored information by probe particles cellular automata
+      - persistent trace left by moving localized structures lattice dynamics
+    seeds:
+      - "doi:10.1063/1.5021130"   # Rupe & Crutchfield, already cited
+      - "title:Computational mechanics of cellular automata: An example"
+      - "title:The attractor-basin portrait of a cellular automaton"
+      - "title:Physics-like models of computation"
+      - "title:Invertible cellular automata: A review"
+      - "title:A soliton cellular automaton"
+      - "title:Conservative logic"
+
+  - id: ORDER
+    title: Interaction order retained only by the background and read back by a later particle
+    gate: true
+    statement: >
+      When two collisions happen in different orders, the outgoing particles can be identical in
+      species, position and timing while the background lattice differs. A later particle crossing
+      the region carries away a different result depending on the order, so the order of past
+      interactions remains causally effective through the background alone. In integrable controls
+      the order leaves no such trace.
+    context: >
+      Non-commuting collisions; order dependence; Yang-Baxter relation; integrable versus
+      non-integrable cellular automata; Rule 54; time shifts of solitons; hidden history.
+    queries:
+      - order of collisions memory cellular automaton
+      - non-commuting particle collisions order dependence lattice
+      - Yang-Baxter collision order integrable cellular automaton
+      - Rule 54 integrable cellular automaton solitons
+      - history dependence hidden degrees of freedom later probe
+      - integrable versus non-integrable reversible cellular automata scattering
+    seeds:
+      - "title:On two integrable cellular automata"
+      - "title:Rule 54: exactly solvable model of nonequilibrium statistical mechanics"
+
+  - id: DESCRIBE
+    title: A compact wall-and-domain description rebuilds the lattice and its future exactly
+    gate: true
+    statement: >
+      A compact description listing domain walls (type, phase, position, velocity) and domain
+      patterns, together with a finite dictionary of wall and domain types, reconstructs every cell
+      of a reversible cellular automaton and predicts its future evolution exactly over a test
+      window not used to build the description.
+    context: >
+      Coarse-grained particle-level description; domain filter; regular domains; emergent
+      computation; lossless compression of spacetime dynamics; exact effective theory.
+    queries:
+      - domain particle description of cellular automata dynamics
+      - regular domains domain walls cellular automata exact reconstruction
+      - coarse-grained particle level description cellular automaton prediction
+      - emergent particles in cellular automata effective dynamics
+      - lossless compressed description of cellular automaton spacetime
+    seeds:
+      - "title:Turbulent pattern bases for cellular automata"
+      - "title:The attractor-basin portrait of a cellular automaton"
+
+  - id: RESPONSE
+    title: Histories are equivalent when they give the same response to every allowed intervention
+    gate: true
+    statement: >
+      Two histories leave an operationally meaningful distinction when the present states they
+      produce respond differently to at least one allowed intervention. Information is characterized
+      by how the present state's response distribution P(outcome | state, intervention) depends on
+      the past, and a sensor accesses only those distinctions its coupling exposes.
+    context: >
+      Causal states; epsilon-machine; epsilon-transducer; predictive equivalence; memory kernels;
+      Mori-Zwanzig projection; process tensor; non-Markovian dynamics under interventions.
+    queries:
+      - causal states predictive equivalence of histories
+      - epsilon transducer input output processes computational mechanics
+      - Mori Zwanzig memory kernel unresolved degrees of freedom history dependence
+      - process tensor non-Markovian interventions
+      - equivalence of histories under interventions response functions
+      - semantic information counterfactual intervention
+    seeds:
+      - "title:Computational mechanics: Pattern and prediction, structure and simplicity"
+      - "title:Computational Mechanics of Input-Output Processes: Structured Transformations and the epsilon-Transducer"
+      - "title:Memory effects in irreversible thermodynamics"
+      - "title:Transport, collective motion, and Brownian motion"
+      - "title:Non-Markovian quantum processes: Complete framework and efficient characterization"
+
+  - id: PERSIST
+    title: Physical memory - consequences of interactions that persist and stay causally effective
+    gate: false   # context for the sensing argument; not a claim on its own
+    statement: >
+      The consequences of an interaction can persist after the interacting objects have moved on,
+      and remain causally effective on later interactions, for example as permanent displacements,
+      hysteresis or stored configurations of equal energy. Storing and reading such records has
+      thermodynamic costs only for logically irreversible operations.
+    queries:
+      - gravitational wave memory effect permanent displacement
+      - Landauer principle logically reversible computation thermodynamics
+      - physical memory equal energy configurations readout
+    seeds:
+      - "title:Irreversibility and heat generation in the computing process"
+      - "title:Logical reversibility of computation"
+      - "title:Nonlinear nature of gravitation and gravitational-wave experiments"
+
+  - id: INFO-FIRST
+    title: Familiar physics recovered from minimal informational rules
+    gate: true
+    statement: >
+      Start from minimal local rules for state, interaction, retention and propagation, with every
+      borrowed piece counted, and test whether familiar physics (a relativistic wave equation, a speed
+      limit, conservation, quantum behaviour) follows, rather than fitting a lattice law to reproduce it.
+    context: >
+      Informational derivation of quantum theory; quantum cellular automata from principles of
+      information processing; digital physics; cellular automaton interpretation; constructor theory.
+    queries:
+      - informational derivation of quantum theory axioms
+      - Dirac equation from principles of information processing
+      - quantum cellular automaton derivation of free quantum field theory
+      - digital physics reversible cellular automaton fundamental physics
+      - cellular automaton interpretation of quantum mechanics
+      - emergence of relativity from discrete information processing
+    seeds:
+      - "title:Informational derivation of quantum theory"
+      - "title:Derivation of the Dirac equation from principles of information processing"
+      - "title:The Cellular Automaton Interpretation of Quantum Mechanics"
+      - "title:Digital mechanics: An informational process based on reversible universal cellular automata"
+      - "doi:10.1098/rspa.2014.0540"   # Constructor theory of information, already cited
+
+  - id: DIRAC-QCA
+    title: Direct symmetry-derived Dirac quantum cellular automaton (spec icp_quantum_dirac_symmetry_qca)
+    gate: true
+    statement: >
+      A one-dimensional two-channel quantum cellular automaton derived from symmetry reproduces Dirac
+      free evolution at low momentum, with a fermion-doubling-type pi mode, Zitterbewegung and scattering
+      from a scalar potential.
+    queries:
+      - Dirac quantum cellular automaton one dimension
+      - Dirac quantum walk continuum limit
+      - fermion doubling quantum walk
+      - no-go theorem scalar quantum cellular automata
+      - Weyl Dirac equations lattice unitary cellular automata
+    seeds:
+      - "arxiv:1212.2839"
+      - "arxiv:1305.0461"
+      - "arxiv:1307.3524"
+      - "arxiv:2601.15885"
+      - "title:From quantum cellular automata to quantum lattice gases"
+      - "title:Weyl, Dirac, and Maxwell equations on a lattice as unitary cellular automata"
+
+  - id: DP-PERSIST
+    title: Persistence near an absorbing-state transition (spec icp_directed_percolation_persistence)
+    gate: true
+    statement: >
+      Persistence of activity and of connectivity in a lattice model near an absorbing-state phase
+      transition, compared against the directed percolation and dynamic percolation universality classes
+      and their persistence exponents.
+    queries:
+      - persistence exponent directed percolation
+      - local persistence absorbing state phase transition
+      - directed percolation universality class cellular automaton
+      - dynamic percolation general epidemic process persistence
+    seeds:
+      - "arxiv:cond-mat/0001070"
+      - "title:Numerical study of local and global persistence in directed percolation"
+
+  - id: BREAK
+    title: Memory of collision order grows as a reversible cellular automaton moves away from integrability
+    gate: true
+    statement: >
+      Starting from the integrable reversible cellular automaton Rule 54, which is exactly blind to the order of two
+      collisions, every testable rule within three bits of it records the order. Across these rules, the less elastic
+      the two-body collisions, the more order is recorded and the larger the share held by the background rather than by
+      the outgoing particles. Fully elastic but non-integrable rules record order in the particles only.
+    context: >
+      Integrability breaking; deformations and perturbations of Rule 54; Yang-Baxter failure; inelastic soliton
+      collisions; conserved quantities of reversible cellular automata; damage spreading; ergodicity classification.
+    queries:
+      - integrability breaking Rule 54 cellular automaton
+      - deformed Rule 54 reversible cellular automaton
+      - perturbed integrable cellular automaton thermalization
+      - inelastic soliton collisions non-integrable lattice
+      - Yang-Baxter violation collision order non-integrable
+      - conserved quantities reversible elementary cellular automata
+      - damage spreading reversible cellular automata
+      - ergodic classification reversible cellular automata conserved quantities
+      - second-order reversible cellular automata particles scattering
+    seeds:
+      - "title:Rule 54: exactly solvable model of nonequilibrium statistical mechanics"
+      - "title:Ergodic behaviors in reversible 3-state cellular automata"
+      - "title:Reversible cellular automata and statistical mechanics"
+      - "title:Additive conserved quantities in discrete-time lattice dynamical systems"
+      - "doi:10.1111/j.1467-9590.2005.00320.x"
+      - "doi:10.21468/scipostphys.12.3.102"
+
+  - id: REACH
+    title: A background record of interaction order is reused by successive later particles
+    gate: true
+    statement: >
+      Once the order of two collisions is held only by the background of a reversible cellular automaton, a sequence of
+      later particles crossing that region each carry away a different outcome depending on the order, and the record
+      survives these readings in nearly all cases. Influence persists when each later particle crosses alone. Integrable
+      controls show none.
+    context: >
+      Non-destructive readout; repeated measurement of a stored record; information storage and transfer in cellular
+      automata; collision-based computing; redundancy of records.
+    queries:
+      - repeated readout stored information cellular automaton gliders
+      - non-destructive reading memory collision-based computing
+      - active information storage transfer cellular automata
+      - persistent record later probe reversible dynamics
+      - redundant records environment repeated measurement classical model
+    seeds:
+      - "title:Local information transfer as a spatiotemporal filter for complex systems"
+
+# ---------------------------------------------------------------------------------------------
+# Claims in evidence/claims.yaml are added automatically as targets.
+# Gated when their status starts with "supported" (gate_status_pattern), unless overridden.
+# Without overrides their queries come from the title through the glossary, which is weak:
+# the reports flag those. Better: give ordinary-term queries below.
+
+glossary:          # project term -> ordinary field term (used only for auto queries)
+  coherence: localized structure
+  coherences: localized structures
+  iota: lattice site
+  shadow: persistent background record
+  bridge: connecting path
+  rebridge: reconnection
+  expression: activation
+  handoff: transfer
+  articulation: articulation point
+  affordance: local transition propensity
+
+claims:
+  include: true
+  gate_status_pattern: "^supported"
+  overrides:
+    GC-001: &transport
+      queries:
+        - persistence of connectivity under turnover of components lattice dynamics
+        - reachability temporal networks path replacement
+        - identity of persistent structures cellular automata despite replacement of parts
+        - self-maintaining structures cellular automaton organizational closure
+    GC-002: *transport
+    GC-003: *transport
+    GC-004: &causal
+      queries:
+        - actual causation preemption redundancy counterfactual
+        - interventional causal analysis cellular automaton
+        - causal necessity and sufficiency of events in dynamical systems
+        - branching continuations susceptibility intervention lattice model
+      seeds:
+        - "title:What caused what? A quantitative account of actual causation using dynamical causal networks"
+    GC-005: *causal
+    GC-007: *causal
+    GC-008: *causal
+    GC-009: *causal
+    GC-010: *causal
+    GC-011: *causal
+    GC-014: *causal

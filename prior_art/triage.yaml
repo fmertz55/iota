@@ -1,0 +1,4 @@
+# Prior-art verdicts. Scope is a target id, or '*' for every target.
+# Verdicts: same, generalizes, special_case, differs, background, irrelevant
+# Written by: python3 scripts/prior_art.py triage TARGET KEY VERDICT "note"
+verdicts: {}

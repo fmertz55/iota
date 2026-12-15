@@ -1,4 +1,4 @@
-.PHONY: validate-dp-persistence finding069-evidence finding070-evidence evidence validate validate-minimal-realization validate-minimal-realization-exact-orbit validate-quantum-dirac validate-quantum-dirac-symmetry-qca validate-quantum-dirac-symmetry-qca-archive verify validate-iota-submission iota-submission paper quantum-dirac-paper clean-paper clean-quantum-dirac-paper
+.PHONY: validate-dp-persistence finding069-evidence finding070-evidence evidence validate validate-minimal-realization validate-minimal-realization-exact-orbit validate-quantum-dirac validate-quantum-dirac-symmetry-qca validate-quantum-dirac-symmetry-qca-archive verify validate-iota-submission iota-submission paper quantum-dirac-paper clean-paper clean-quantum-dirac-paper prior-art prior-art-check test-prior-art
 
 PYTHON ?= $(shell command -v python3 2>/dev/null || command -v python 2>/dev/null)
 
@@ -66,3 +66,15 @@ clean-paper:
 
 clean-quantum-dirac-paper:
 	latexmk -C -outdir=build/quantum_dirac_paper quantum_dirac_paper/main.tex
+
+# Prior-art gate (prior_art/README.md). sweep and snowball need network and OPENALEX_API_KEY.
+prior-art:
+	$(PYTHON) scripts/prior_art.py sweep
+	$(PYTHON) scripts/prior_art.py snowball
+	$(PYTHON) scripts/prior_art.py report
+
+prior-art-check:
+	$(PYTHON) scripts/prior_art.py check
+
+test-prior-art:
+	$(PYTHON) -m unittest discover -s tests/prior_art -p 'test_*.py'
