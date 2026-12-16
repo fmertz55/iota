@@ -1,0 +1,13 @@
+{
+ "docs/ICP_MIR_REVERSIBLE_MIRROR_001_CONTRACT.md": "6d2c3e0d7d785cfd99c22ef3973d145db3f9178fb26c427b8bbfe70a17934164",
+ "output/minimal_realization/MIR-REVERSIBLE-SPECIES-001/results.json": "305e1b75dec0b8121b8faf24be63bace29e225e13634b972935b9a89b0af580c",
+ "src/minimal_realization_reversible/collide2.py": "8033e5df048bb462855f2fbbd9558e37b58cd84a0964d583a73ba74c54713d41",
+ "src/minimal_realization_reversible/form1.py": "ab3ea7999e5d599d3e867ea536daf8a9c3a671d1dbfc29546dd21a1009c43fab",
+ "src/minimal_realization_reversible/inventory1.py": "7ddfcdb84e2e4de29f3b4a0cba576966f3b208156cb7297d5f1efb0645db35d4",
+ "src/minimal_realization_reversible/mirror1.py": "21f1007a7ac5a9e190ef950b4656230c2cff5051b88e064cd9ed700fcd8f9420",
+ "src/minimal_realization_reversible/order2.py": "b2c0da22e0327e4d56414983e11a855231b34311b44ea980298efb0ff16a74bd",
+ "src/minimal_realization_reversible/order3.py": "d67144b2dbd657e1212614f853453de99e2bd29f2f5aaa00069ad8afd0d354cb",
+ "src/minimal_realization_reversible/species1.py": "662d744a2ce56ac4602a9709f8b7fd31b08174414fff0bbe9bbc1bc37bfefabc",
+ "src/minimal_realization_reversible/stress1.py": "6b65961bfbe4c9c62e8e7f22b2c6fa52b954ecab8638d22f4800a13b9a29fc1e",
+ "src/minimal_realization_reversible/vacuum_collide.py": "d7ecd5cae0f9681fa4ab8de09f60d7a2b4e8a4b8b6f5de3ca7d5ff770c9c36f6"
+}

@@ -33,6 +33,20 @@ shows up in them too. Ordinary geometry, not a re-expression of the record; the 
 A reader sent in so that it meets the target after 6,400 + Delta ticks reads the order back in 573/588 cases:
 22s 166/168, 201 73/73, 147 140/143, 114s 58/58, 58s 69/69, 82s 35/43, 26s 32/34. RCA54: 0/100.
 
+## Addendum (post hoc, DC audit, 2026-12-16): all 15 late misses come from one side
+The 15 cases without a late read-back all have side = +1 (readers approach from the left): 282/297 read back from
+the left, 291/291 from the right. In every missed case all probes (160 in total) interacted in both orders; the
+order simply did not change their outcome. Ten misses are in the mirror pair 26s/82s (2 in 26s, 8 in 82s), all with
+side = +1. Cases: `form001_late_misses.csv` (DC's audit).
+Note: the mirror image of a 26s case with side = +1 is an 82s case with side = -1, and the reverse. Misses on the same
+lab side in both members of a mirror pair are not what a handed rule would produce; they point to something
+handed in the setup (seed anchoring, offset placement, or side-specific case grids, the "handed preparation" source
+found in SHADOW-007), unless it is sampling. The cases are not mirror-matched, so nothing is concluded.
+**Research list:** an exact reflection test: for each miss, (a) its exact mirror image (whole configuration reflected,
+mirror rule), which must miss by symmetry and checks the code; (b) the mirrored case as the design would build it
+(mirror species re-seeded on side -1 with the same d, Delta, tau). (a) misses and (b) reads back: the asymmetry is in
+the preparation, not the physics.
+
 ## Consequences for the paper
 - C4 is strengthened: records are read back by new travellers long after they form (97.4%), and the 18% late
   "losses" of STRESS-001 are explained (records overtaking outgoing movers in one symmetry class), not fading.

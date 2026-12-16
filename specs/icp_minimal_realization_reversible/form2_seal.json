@@ -1,0 +1,7 @@
+{
+ "docs/ICP_MIR_REVERSIBLE_FORM_002_CONTRACT.md": "d981a5a236b245893c38bb8cee961607663ff2ad19489258041eb1c5e0b3c165",
+ "src/minimal_realization_reversible/fam2.py": "06fd7a8c40519a1dae9f9b95e8317a23d34d918b3fa36b9963ddc512291ed15c",
+ "src/minimal_realization_reversible/form2.py": "d6fae48c716bdaf10e889aac51a30b6369659f460e9db45bddbee65b4c6f7bed",
+ "src/minimal_realization_reversible/rad2.py": "ce7ec1e45e2755925b544073ffcba748bfe019462c7916dda57cf6822735c1b3",
+ "src/minimal_realization_reversible/stress1_verdicts.py": "d26357d2279714ba85d17ab2a47e03f02f3b62345de540674e06aa587a037d61"
+}

@@ -1,62 +1,94 @@
-# Outline: Physical Review E submission (draft 0, 2026-11-23)
+# Outline: Physical Review E submission (draft 1, 2026-12-16)
 
-**Working title:** Breaking integrability makes reversible cellular automata remember the order of events, in the background
+**Working title:** Breaking integrability makes reversible cellular automata remember the order of collisions, in
+records that later particles read
 
 **Author:** Douglas Clark, Independent Researcher
 
+Changes from draft 0 (2026-11-23): claims restated after STRESS-001 (pre-registered attempt to kill them) and FORM-001;
+C2 narrowed; C4 strengthened; new robustness section; formation finding added (post hoc, replication pending as
+FORM-002); disclosures. Every number below is from a frozen run or labelled post hoc.
+
 ## One-sentence claim
 In one-dimensional second-order reversible cellular automata, the integrable rules RCA54 and RCA201 are exactly blind to
-the order of two interactions (the known Yang-Baxter result). Breaking integrability makes the dynamics record that order.
-How much is recorded, and whether it is held by the background rather than the outgoing particles, tracks the
-inelasticity of collisions. A background-held order record is read back and reused by later particles.
+the order of two collisions (the known Yang-Baxter result). Their non-integrable neighbours record it, and the less
+elastic the collisions and the fewer local conserved quantities the rule has, the more they record. Inelastic
+collisions leave background records; a record can hold the order alone, and later particles, including ones sent in
+thousands of steps later, read it back.
 
 ## Abstract (about 200 words, to be written)
-Problem: integrability breaking is studied through charges, thermalization and transport; what the dynamics *remembers*
-is not measured. Approach: matched worlds that differ only in the order of two collisions (exact space-time translates);
-order information counted in outgoing particles vs background. Results: C1-C4 below with numbers. Controls: two
-integrable rules give exactly zero.
+Problem: integrability breaking is studied through charges, thermalization and transport; what the dynamics remembers
+of its own history is not measured. Approach: matched worlds that differ only in the order of two collisions (exact
+space-time translates); pre-registered tests with exact integrable controls, an independent reimplementation and a
+literature gate. Results: C1-C4. Order matters far more than timing; the trend survives a damage-spreading control and
+a collision-free integrability measure; background records are read back by new particles after 6,400 steps.
 
-## Claims, with the evidence each rests on (all pre-registered; frozen tags in the repository)
-- **C1 Integrable zero (control, known).** RCA54 (second-order Wolfram 250) and RCA201 (second-order Wolfram 5):
-  0 order bits in 772 and 778 touched cases; for RCA54 also target positions equal in AB and BA (ORDER-002).
-  Cite Ablowitz et al. 2005.
-- **C2 Order memory tracks integrability breaking (headline).** 24 testable rules within table distance 3 of RCA54:
-  Spearman rho(elasticity, order bits) = -0.67 (p = 3.4e-4); rho(elasticity, background bits) = -0.72 (p = 6.3e-5);
-  clean-vs-inelastic split 13/14 (BREAK-002). Elastic but non-integrable rules (254, 50) record order only in the movers.
-- **C3 The background holds it, sometimes alone.** 7 shadow-forming rules: 0.82-0.99 order bits per case, 0.45-0.95
-  of them readable from the background, 0.03-0.22 from the background alone (ORDER-002).
-- **C4 The background record is causally live and reusable.** With movers identical in species, position and delay
-  (710/823 cases), a later particle reads the order back (588 cases; RCA54 0/1470) (ORDER-003). One record conditions
-  2.7-5.8 of 6 successive encounters and persists in 97-100% (REACH-001); crossing alone, with no earlier products,
-  2.4-5.2 of 6 (REACH-002; >= 80% of the sequential reach in 4/7 rules).
+## Claims and evidence (pre-registered unless marked; frozen tags in the repository)
+- **C1 Integrable zero (known; control).** RCA54 (second-order 250) and RCA201 (second-order 5): 0 order in 772 and 778
+  touched cases (ORDER-002); reproduced by independent code, 200/200 (STRESS-001 T5). Cite Bobenko et al. 1993;
+  Ablowitz et al. 2004, 2005 (order invariance from Yang-Baxter).
+- **C2 Order memory grows as integrability breaks (headline, as narrowed).** Rules within table distance 3 of RCA54,
+  merged into 15 symmetry classes (mirror and complement): rho(elasticity, order) = -0.70, permutation p = 0.005,
+  stable to dropping any class (max p 0.016) and within the inelastic regime (rho -0.44) (STRESS-001 T2).
+  Survives a damage-spreading control (partial -0.64, 95% CI [-0.95, -0.001]) and a background-blind elasticity; classes
+  with local conserved quantities record less order (p = 0.016) (T1, T3). Order is special: delaying the second
+  collision by one period changes the outcome far less often than swapping the order (median sham/order 0.00) (T1).
+  **Narrowed:** the background's share of the order does not survive the damage-spreading control (partial -0.52,
+  CI [-0.90, 0.13]); it is not claimed to track integrability.
+- **C2' Inelastic collisions make records (post hoc; FORM-002 pending).** Whether a background record forms tracks the
+  background-blind elasticity (rho -0.81, p = 0.0003; partial on damage spreading -0.70, CI [-0.94, -0.23]); once a
+  record forms, how often it differs by order does not track elasticity (rho -0.05). Fresh distance-4 replication
+  (FORM-001): directions agree but only 5 classes were testable (frozen minimum 8): inconclusive. FORM-002 (neighbours
+  of RCA201) decides whether this is reported as confirmed or as exploratory.
+- **C3 Background records hold the order, sometimes alone.** 7 shadow-forming rules: order in 0.82-0.99 of cases,
+  background-only in 823 cases (ORDER-002); robust to the mover-detector width (813 and 805 at widths 24 and 32)
+  (STRESS-001 T4). The order is written in the record's content: both orders always leave a background.
+- **C4 Records are causally live, reusable and durable.** With outgoing particles identical in species, position and
+  delay, a later particle reads the order back in 588 cases (RCA54 0/1470) (ORDER-003); one record conditions 2.7-5.8
+  of 6 successive encounters and persists in 97-100% (REACH-001/002); a new particle sent in after 6,400 steps still
+  reads it in 573/588 cases (RCA54 0/100) (FORM-001 L). On a 4x larger ring nothing changes (T4). In one symmetry class
+  (58/114) the growing record later overtakes the slower outgoing particles (FORM-001 G: contact in 107/107 late
+  events, 0/20 controls), after which the order is visible in them as well.
 
 ## Sections
-I. Introduction: integrability breaking in RCA54 and its observables; order-invariance <=> Yang-Baxter; the open
-   question of where history goes when it fails. One paragraph of motivation (information-first view).
-II. Model and methods: second-order reversible ECA; **convention table** (our Wolfram numbers vs Bobenko RCA54/RCA201;
-   our "201" pair is not RCA201); particle catalog (SPECIES-001); swap design and exact slot translation; coarse
-   readout (movers / background words); touched criterion; order bits; elasticity (v2); pre-registration and validity
-   controls.
-III. Results: A. Integrable zero (C1). B. Order memory across the RCA54 neighbourhood (C2). C. Where the order is held
-   (C3). D. Read-back and reach (C4).
-IV. Discussion: elastic non-integrable rules; relation to damage spreading, active information storage and quantum
-   Darwinism (redundancy as future work); limits.
-Appendix: A. The invalid first run and its fix (ORDER-001), and the failed elasticity proxy (BREAK-001). B. Sample sizes
-   and validity checks per run. C. Code and data availability (repository, tags).
+I. Introduction: integrability breaking in RCA54 and its observables (transport, thermalization, Lopez-Piqueres et al.
+   2022); order invariance <=> Yang-Baxter (Ablowitz; continuum analogue: Lamacraft 2013, diffractive scattering); the
+   open question: where does the history of collisions go when Yang-Baxter fails? One paragraph of motivation
+   (records as physical constraints on later dynamics); no more.
+II. Model and methods: second-order reversible ECA; convention table (our numbers vs Bobenko's RCA54/RCA201; our "201"
+   pair is not RCA201); species catalogue (SPECIES-001); swap design and exact slot translation; coarse readout; touched
+   criterion; elasticity (v2 and background-blind); symmetry classes; pre-registration, validity controls, kill rules.
+III. Results: A. Integrable zero (C1). B. Order memory across the neighbourhood (C2). C. Records and where the order is
+   held (C2', C3). D. Read-back, reuse and durability (C4).
+IV. Robustness (new): sham timing control; damage spreading; conserved-quantity count; class-level statistics; detector
+   width and ring size; independent reimplementation; literature gate. One table: each objection, test, outcome.
+V. Discussion: why order and not timing; records vs particles (computational mechanics, collision-based computing:
+   Adamatzky; information storage: Lizier); the narrowed background claim; growing records; limits (one family of
+   rules, 1D, deterministic); outlook (redundancy of records, quantum switch analogues).
+Appendix: A. Failed runs and fixes (ORDER-001 detector, BREAK-001 elasticity proxy, FORM-001 F underpowered).
+   B. Sample sizes and validity per run. C. Code, data, contracts and tags.
 
-## Figures (5)
-1. Design: AB vs BA space-time diagrams for one shadow rule and for RCA54.
-2. Headline: order bits and background bits vs elasticity (24 rules), with the integrable zeros marked.
-3. Partition per rule: movers / background / background-only (shadow rules, nulls, controls).
-4. Read-back and reach: fraction read back; sequential vs fresh reach per rule; persistence after 6 encounters.
-5. (Appendix) Validity: slot-equivalence checks, control distributions.
+## Figures (6)
+1. Design: AB vs BA (and the sham) space-time diagrams, one shadow rule and RCA54.
+2. Headline: order vs elasticity over symmetry classes, integrable zeros marked; inset sham/order.
+3. Records: formation vs background-blind elasticity; conditional order share (C2').
+4. Partition per rule: movers / background / background-only (C3).
+5. Read-back: fraction read back, reach over 6 encounters, late reader at 6,400 steps (C4).
+6. Robustness summary (or a table in IV).
+
+## Disclosures (in Methods or the robustness section)
+- STRESS-001's class-level T2 statistics were computed before freezing (during code testing).
+- Timing checks rest on the target side: in the sampled read-back cases no reader-side particle survives.
+- Coarse background counts are lower bounds (independent raw comparison finds more).
+- C2' was found post hoc; its status follows FORM-002.
+- Rule 147's class was used in FORM-001 although rule 147 was an ORDER pair.
 
 ## Left out on purpose
-CLOCK-001/002 (separate question), SHADOW capacity results (cited to the Complex Systems paper), redshift, ICP beyond
-one paragraph.
+CLOCK-001/002, SHADOW capacity (cite the Complex Systems paper), redshift, ICP beyond one paragraph.
 
 ## To do before prose
-1. Bootstrap confidence intervals for all bit estimates (from the stored per-case outputs; no new runs).
-2. Figure scripts (figure-style).
+1. FORM-002 (pre-registered replication of C2' around RCA201).
+2. Figure scripts (figure-style); recompute CIs at class level where figures use classes.
 3. Check Bobenko et al. 1993 and the RCA201 identification against the original paper.
-4. Check PRE length and format rules and arXiv endorsement.
+4. PRE length and format; arXiv endorsement.
+5. Outside reader (STRESS-001 T7) on the full draft.
