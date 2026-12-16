@@ -12,9 +12,9 @@ FORM-002); disclosures. Every number below is from a frozen run or labelled post
 ## One-sentence claim
 In one-dimensional second-order reversible cellular automata, the integrable rules RCA54 and RCA201 are exactly blind to
 the order of two collisions (the known Yang-Baxter result). Their non-integrable neighbours record it, and the less
-elastic the collisions and the fewer local conserved quantities the rule has, the more they record. Inelastic
-collisions leave background records; a record can hold the order alone, and later particles, including ones sent in
-thousands of steps later, read it back.
+elastic the collisions and the fewer local conserved quantities the rule has, the more they record, in two rule
+families (radius 1 and radius 2). Where collisions leave background records, the records hold the order, sometimes
+alone, and later particles, including ones sent in thousands of steps later, read it back.
 
 ## Abstract (about 200 words, to be written)
 Problem: integrability breaking is studied through charges, thermalization and transport; what the dynamics remembers
@@ -35,11 +35,15 @@ a collision-free integrability measure; background records are read back by new 
   collision by one period changes the outcome far less often than swapping the order (median sham/order 0.00) (T1).
   **Narrowed:** the background's share of the order does not survive the damage-spreading control (partial -0.52,
   CI [-0.90, 0.13]); it is not claimed to track integrability.
-- **C2' Inelastic collisions make records (post hoc; FORM-002 pending).** Whether a background record forms tracks the
-  background-blind elasticity (rho -0.81, p = 0.0003; partial on damage spreading -0.70, CI [-0.94, -0.23]); once a
-  record forms, how often it differs by order does not track elasticity (rho -0.05). Fresh distance-4 replication
-  (FORM-001): directions agree but only 5 classes were testable (frozen minimum 8): inconclusive. FORM-002 (neighbours
-  of RCA201) decides whether this is reported as confirmed or as exploratory.
+- **C2 replicated in a second rule family (FORM-002).** RCA54 embedded at radius 2 with 1-2 table bits flipped,
+  85 symmetry classes, radius-2 engine validated against the radius-1 pipeline and T5: rho(background-blind
+  elasticity, order) = -0.61, p < 10^-5; partial on damage spreading -0.64, 95% CI [-0.76, -0.47].
+- **C2' Records hold the order once formed (confirmed); "inelastic collisions make records" (refuted out of family).**
+  Post hoc at radius 1, formation tracked background-blind elasticity (rho -0.81). Pre-registered at radius 2 it does
+  not (rho -0.04, p = 0.71; 26 of 85 classes form no record although their collisions change species: inelasticity can
+  go into the particles). What does generalize: once a record forms it holds the order (median share 1.00 over 59
+  classes), independently of elasticity (rho 0.01, CI [-0.22, 0.23]). Report the radius-1 formation result as a
+  post hoc observation that failed replication.
 - **C3 Background records hold the order, sometimes alone.** 7 shadow-forming rules: order in 0.82-0.99 of cases,
   background-only in 823 cases (ORDER-002); robust to the mover-detector width (813 and 805 at widths 24 and 32)
   (STRESS-001 T4). The order is written in the record's content: both orders always leave a background.
@@ -80,14 +84,16 @@ Appendix: A. Failed runs and fixes (ORDER-001 detector, BREAK-001 elasticity pro
 - STRESS-001's class-level T2 statistics were computed before freezing (during code testing).
 - Timing checks rest on the target side: in the sampled read-back cases no reader-side particle survives.
 - Coarse background counts are lower bounds (independent raw comparison finds more).
-- C2' was found post hoc; its status follows FORM-002.
+- C2' (formation) was found post hoc and failed its pre-registered replication (FORM-002); reported as such.
+- The case construction is not mirror-symmetric (seeds anchored at their leftmost cell): all 15 late misses came from
+  one side, exact reflections reproduce them 15/15 and design-built mirrors read back 15/15 (MIRROR-001).
 - Rule 147's class was used in FORM-001 although rule 147 was an ORDER pair.
 
 ## Left out on purpose
 CLOCK-001/002, SHADOW capacity (cite the Complex Systems paper), redshift, ICP beyond one paragraph.
 
 ## To do before prose
-1. FORM-002 (pre-registered replication of C2' around RCA201).
+1. Done: FORM-002 (C2 replicated at radius 2; formation refuted; records hold order) and MIRROR-001.
 2. Figure scripts (figure-style); recompute CIs at class level where figures use classes.
 3. Check Bobenko et al. 1993 and the RCA201 identification against the original paper.
 4. PRE length and format; arXiv endorsement.
