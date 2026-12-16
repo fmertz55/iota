@@ -75,6 +75,9 @@ targets:
     seeds:
       - "title:On two integrable cellular automata"
       - "title:Rule 54: exactly solvable model of nonequilibrium statistical mechanics"
+      - "arxiv:2106.01292"
+      - "doi:10.1103/physreva.87.012707"
+      - "doi:10.1088/1751-8121/ac6b66"
 
   - id: DESCRIBE
     title: A compact wall-and-domain description rebuilds the lattice and its future exactly
@@ -228,6 +231,11 @@ targets:
       - "title:Additive conserved quantities in discrete-time lattice dynamical systems"
       - "doi:10.1111/j.1467-9590.2005.00320.x"
       - "doi:10.21468/scipostphys.12.3.102"
+      - "arxiv:2603.25424"
+      - "arxiv:2106.01292"
+      - "doi:10.1088/1751-8121/ac6b66"
+      - "doi:10.1103/physreva.87.012707"
+      - "doi:10.1016/0375-9601(92)90185-o"
 
   - id: REACH
     title: A background record of interaction order is reused by successive later particles
@@ -248,6 +256,8 @@ targets:
       - redundant records environment repeated measurement classical model
     seeds:
       - "title:Local information transfer as a spatiotemporal filter for complex systems"
+      - "doi:10.1063/1.3486801"
+      - "doi:10.1007/978-3-540-92910-9_58"
 
 # ---------------------------------------------------------------------------------------------
 # Claims in evidence/claims.yaml are added automatically as targets.

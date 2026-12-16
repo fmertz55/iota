@@ -1,4 +1,452 @@
 # Prior-art verdicts. Scope is a target id, or '*' for every target.
 # Verdicts: same, generalizes, special_case, differs, background, irrelevant
-# Written by: python3 scripts/prior_art.py triage TARGET KEY VERDICT "note"
-verdicts: {}
+verdicts:
+  BREAK:
+    arxiv:1311.4297:
+      by: claude-first-read (title/abstract); to be confirmed by DC
+      date: '2026-12-16'
+      note: generalized second-order reversible CA
+      verdict: background
+    arxiv:2603.25424:
+      by: DC
+      date: '2026-12-16'
+      note: integrability-preserving quantum and stochastic deformations of RCA54; not deterministic integrability
+        breaking
+      verdict: background
+    doi:10.1007/978-3-642-74554-6_78:
+      by: claude-first-read (title/abstract); to be confirmed by DC
+      date: '2026-12-16'
+      note: 'Takesue: thermodynamics of elementary reversible CA; context for T3 conserved quantities'
+      verdict: background
+    doi:10.1007/978-4-431-56606-9_10:
+      by: claude-first-read (title/abstract); to be confirmed by DC
+      date: '2026-12-16'
+      note: reversible CA monograph
+      verdict: background
+    doi:10.1007/s00354-018-0034-6:
+      by: claude-first-read (title/abstract); to be confirmed by DC
+      date: '2026-12-16'
+      note: reversible CA survey
+      verdict: background
+    doi:10.1007/s10955-017-1760-8:
+      by: claude-first-read (title/abstract); to be confirmed by DC
+      date: '2026-12-16'
+      note: self-organisation with coalescent (annihilating) particles; irreversible, no order record
+      verdict: background
+    doi:10.1007/s11047-010-9222-0:
+      by: claude-first-read (title/abstract); to be confirmed by DC
+      date: '2026-12-16'
+      note: hierarchy of conservation laws in a CA; context for T3
+      verdict: background
+    doi:10.1016/0167-2789(90)90001-6:
+      by: claude-first-read (title/abstract); to be confirmed by DC
+      date: '2026-12-16'
+      note: soliton CA; integrable side
+      verdict: background
+    doi:10.1016/0167-2789(90)90188-u:
+      by: claude-first-read (title/abstract); to be confirmed by DC
+      date: '2026-12-16'
+      note: 'Takesue: relaxation of elementary reversible CA; context for T3'
+      verdict: background
+    doi:10.1016/0167-2789(90)90190-z:
+      by: claude-first-read (title/abstract); to be confirmed by DC
+      date: '2026-12-16'
+      note: reversible CA and chemical turbulence
+      verdict: background
+    doi:10.1016/0375-9601(92)90185-o:
+      by: claude-first-read (title/abstract); to be confirmed by DC
+      date: '2026-12-16'
+      note: 'damage spreading and Lyapunov exponents: the method of STRESS-001 T1'
+      verdict: background
+    doi:10.1016/0375-9601(92)90585-a:
+      by: claude-first-read (title/abstract); to be confirmed by DC
+      date: '2026-12-16'
+      note: integrable CA construction; integrable side
+      verdict: background
+    doi:10.1016/b978-0-444-88035-2.50007-9:
+      by: claude-first-read (title/abstract); to be confirmed by DC
+      date: '2026-12-16'
+      note: general review chapter
+      verdict: irrelevant
+    doi:10.1016/j.chaos.2005.05.013:
+      by: claude-first-read (title/abstract); to be confirmed by DC
+      date: '2026-12-16'
+      note: glider collisions in first-order ECA rule 54 and logic gates
+      verdict: background
+    doi:10.1016/j.physleta.2004.08.025:
+      by: claude-first-read (title/abstract); to be confirmed by DC
+      date: '2026-12-16'
+      note: conserved quantity of a quantum-walk reversible CA
+      verdict: background
+    doi:10.1016/j.tcs.2004.06.011:
+      by: claude-first-read (title/abstract); to be confirmed by DC
+      date: '2026-12-16'
+      note: complexity of reversible CA
+      verdict: background
+    doi:10.1016/s0167-2789(96)00260-6:
+      by: claude-first-read (title/abstract); to be confirmed by DC
+      date: '2026-12-16'
+      note: 'Takesue: Boltzmann-type equations for elementary reversible CA'
+      verdict: background
+    doi:10.1080/03081079.2012.695897:
+      by: claude-first-read (title/abstract); to be confirmed by DC
+      date: '2026-12-16'
+      note: computation in reversible CA
+      verdict: background
+    doi:10.1080/17445760.2022.2052871:
+      by: claude-first-read (title/abstract); to be confirmed by DC
+      date: '2026-12-16'
+      note: Fredkin gates in reversible CA
+      verdict: background
+    doi:10.1088/1751-8121/ac1dbf:
+      by: claude-first-read (title/abstract); to be confirmed by DC
+      date: '2026-12-16'
+      note: Yang-Baxter integrable CA with four-site update; integrable side
+      verdict: background
+    doi:10.1088/1751-8121/ac6b66:
+      by: DC
+      date: '2026-12-16'
+      note: backscattering perturbation of RCA54; thermalization and diffusion, no order or record observable
+      verdict: differs
+    doi:10.1088/1751-8121/ae925e/v1/decision1:
+      by: claude-first-read (title/abstract); to be confirmed by DC
+      date: '2026-12-16'
+      note: review record of Paletta & Prosen 2026 (a Publons entry, not a paper)
+      verdict: irrelevant
+    doi:10.1088/1751-8121/ae925e/v1/review2:
+      by: claude-first-read (title/abstract); to be confirmed by DC
+      date: '2026-12-16'
+      note: review record of Paletta & Prosen 2026 (a Publons entry, not a paper)
+      verdict: irrelevant
+    doi:10.1088/1751-8121/ae925e/v2/response1:
+      by: claude-first-read (title/abstract); to be confirmed by DC
+      date: '2026-12-16'
+      note: review record of Paletta & Prosen 2026 (a Publons entry, not a paper)
+      verdict: irrelevant
+    doi:10.1103/physrevlett.59.2499:
+      by: claude-first-read (title/abstract); to be confirmed by DC
+      date: '2026-12-16'
+      note: 'Takesue: additive conserved quantities of elementary reversible CA; T3 cross-check'
+      verdict: background
+    doi:10.1109/icccas.2002.1179003:
+      by: claude-first-read (title/abstract); to be confirmed by DC
+      date: '2026-12-16'
+      note: encryption application
+      verdict: irrelevant
+    doi:10.1142/s0129183112500520:
+      by: claude-first-read (title/abstract); to be confirmed by DC
+      date: '2026-12-16'
+      note: dynamics of first-order ECA rule 54 (not RCA54)
+      verdict: background
+    doi:10.1142/s012918311550120x:
+      by: claude-first-read (title/abstract); to be confirmed by DC
+      date: '2026-12-16'
+      note: rule 150 on finite rings over p-adic states; word match
+      verdict: irrelevant
+    doi:10.1142/s0218127417500821:
+      by: claude-first-read (title/abstract); to be confirmed by DC
+      date: '2026-12-16'
+      note: memory here is a rule feature, not a record left by collisions
+      verdict: background
+    s2:404d5db526a3a2c6acaef7c764492349421dddc3:
+      by: claude-first-read (title/abstract); to be confirmed by DC
+      date: '2026-12-16'
+      note: conservation in Rule 110 binary collisions
+      verdict: background
+  ORDER:
+    arxiv:0707.0755:
+      by: claude-first-read (title/abstract); to be confirmed by DC
+      date: '2026-12-16'
+      note: spatiotemporal intermittency universality classes in coupled maps
+      verdict: irrelevant
+    arxiv:2412.15144:
+      by: claude-first-read (title/abstract); to be confirmed by DC
+      date: '2026-12-16'
+      note: primordial gravitational waves; word match
+      verdict: irrelevant
+    doi:10.1007/978-3-030-86887-1_12:
+      by: claude-first-read (title/abstract); to be confirmed by DC
+      date: '2026-12-16'
+      note: reversibility of first-order ECA 180 on finite rings
+      verdict: irrelevant
+    doi:10.1007/978-4-431-56606-9_10:
+      by: claude-first-read (title/abstract); to be confirmed by DC
+      date: '2026-12-16'
+      note: reversible CA monograph
+      verdict: background
+    doi:10.1007/978-94-007-1023-8_7:
+      by: claude-first-read (title/abstract); to be confirmed by DC
+      date: '2026-12-16'
+      note: Yang-Baxter maps for matrix solitons; integrable side
+      verdict: background
+    doi:10.1007/s11040-026-09569-9:
+      by: claude-first-read (title/abstract); to be confirmed by DC
+      date: '2026-12-16'
+      note: integrable CA over finite fields; integrable side only
+      verdict: background
+    doi:10.1007/s11047-010-9222-0:
+      by: claude-first-read (title/abstract); to be confirmed by DC
+      date: '2026-12-16'
+      note: hierarchy of conservation laws in a CA; context for T3 conserved quantities
+      verdict: background
+    doi:10.1007/s11128-016-1335-7:
+      by: claude-first-read (title/abstract); to be confirmed by DC
+      date: '2026-12-16'
+      note: quantum walks in curved spacetime
+      verdict: irrelevant
+    doi:10.1016/0375-9601(92)90585-a:
+      by: claude-first-read (title/abstract); to be confirmed by DC
+      date: '2026-12-16'
+      note: integrable CA construction; no order or background-record test
+      verdict: background
+    doi:10.1016/b978-0-444-88035-2.50007-9:
+      by: claude-first-read (title/abstract); to be confirmed by DC
+      date: '2026-12-16'
+      note: general review chapter
+      verdict: irrelevant
+    doi:10.1016/s0960-0779(01)00144-8:
+      by: claude-first-read (title/abstract); to be confirmed by DC
+      date: '2026-12-16'
+      note: soliton CA; integrable side
+      verdict: background
+    doi:10.1063/1.2227641:
+      by: claude-first-read (title/abstract); to be confirmed by DC
+      date: '2026-12-16'
+      note: Yang-Baxter maps and quad-graph integrability; integrable side
+      verdict: background
+    doi:10.1088/0266-5611/20/4/012:
+      by: claude-first-read (title/abstract); to be confirmed by DC
+      date: '2026-12-16'
+      note: 'pairwise, order-independent vector-NLS soliton collisions via Yang-Baxter: the integrable case'
+      verdict: special_case
+    doi:10.1088/1367-2630/11/11/113014:
+      by: claude-first-read (title/abstract); to be confirmed by DC
+      date: '2026-12-16'
+      note: entanglement generation in quantum soliton collisions; no order record
+      verdict: irrelevant
+    doi:10.1088/1367-2630/18/9/093020:
+      by: claude-first-read (title/abstract); to be confirmed by DC
+      date: '2026-12-16'
+      note: quantum process-matrix framework for indefinite causal order; operational order of events, not a classical
+        lattice record of collision order
+      verdict: background
+    doi:10.1088/1367-2630/aab29e:
+      by: claude-first-read (title/abstract); to be confirmed by DC
+      date: '2026-12-16'
+      note: inelastic non-integrable soliton collisions (radiation, fission); no order test
+      verdict: background
+    doi:10.1088/1751-8121/ac1dbf:
+      by: claude-first-read (title/abstract); to be confirmed by DC
+      date: '2026-12-16'
+      note: Yang-Baxter integrable CA with four-site update; integrable side
+      verdict: background
+    doi:10.1088/1751-8121/ac6b66:
+      by: DC
+      date: '2026-12-16'
+      note: backscattering perturbation of RCA54; transport, not records of collision order
+      verdict: differs
+    doi:10.1103/physreva.87.012707:
+      by: DC
+      date: '2026-12-16'
+      note: weak Yang-Baxter violation makes three-body scattering diffractive; continuum analogue, cite in introduction
+      verdict: background
+    doi:10.1103/physreve.104.054123:
+      by: claude-first-read (title/abstract); to be confirmed by DC
+      date: '2026-12-16'
+      note: integrable medium-range spin chains and CA; integrable side
+      verdict: background
+    doi:10.1103/physrevlett.122.250603:
+      by: claude-first-read (title/abstract); to be confirmed by DC
+      date: '2026-12-16'
+      note: operator entanglement in integrable quantum Rule 54; integrable side
+      verdict: background
+    doi:10.1111/j.1467-9590.2005.00320.x:
+      by: claude-first-read (title/abstract); to be confirmed by DC
+      date: '2026-12-16'
+      note: 'order invariance of integrable soliton collisions from Yang-Baxter: the known integrable case, our
+        C1 control'
+      verdict: special_case
+    doi:10.1142/9789812795533_0008:
+      by: claude-first-read (title/abstract); to be confirmed by DC
+      date: '2026-12-16'
+      note: heavy-ion thermal models; word match
+      verdict: irrelevant
+    doi:10.1142/s0217751x04019895:
+      by: claude-first-read (title/abstract); to be confirmed by DC
+      date: '2026-12-16'
+      note: integrability in QCD; word match
+      verdict: irrelevant
+    doi:10.1142/s0218127417500821:
+      by: claude-first-read (title/abstract); to be confirmed by DC
+      date: '2026-12-16'
+      note: memory here is a rule feature (cells use past states), not a record left by collisions
+      verdict: background
+    doi:10.22331/q-2021-08-03-515:
+      by: claude-first-read (title/abstract); to be confirmed by DC
+      date: '2026-12-16'
+      note: causal influence in reversible evolutions (operational theories); no collision-order record
+      verdict: background
+    doi:10.2298/tsci180510076x:
+      by: claude-first-read (title/abstract); to be confirmed by DC
+      date: '2026-12-16'
+      note: continuum soliton equation; word match
+      verdict: irrelevant
+    doi:10.25088/complexsystems.26.1.39:
+      by: claude-first-read (title/abstract); to be confirmed by DC
+      date: '2026-12-16'
+      note: formalism for particles and ether in ECA Rule 54
+      verdict: background
+    doi:10.3233/fi-222129:
+      by: claude-first-read (title/abstract); to be confirmed by DC
+      date: '2026-12-16'
+      note: number-conserving CA via particle flow; conservation, not order records
+      verdict: background
+    s2:404d5db526a3a2c6acaef7c764492349421dddc3:
+      by: claude-first-read (title/abstract); to be confirmed by DC
+      date: '2026-12-16'
+      note: conservation in Rule 110 binary glider collisions; no order record
+      verdict: background
+  REACH:
+    arxiv:2610.34428:
+      by: claude-first-read (title/abstract); to be confirmed by DC
+      date: '2026-12-16'
+      note: persistent link records biasing later use in an optical network; a record that shapes future input,
+        not a CA order record
+      verdict: background
+    doi:10.1007/978-3-540-79709-8_21:
+      by: claude-first-read (title/abstract); to be confirmed by DC
+      date: '2026-12-16'
+      note: most general conservation law for a CA
+      verdict: background
+    doi:10.1007/978-3-540-92910-9_58:
+      by: DC
+      date: '2026-12-16'
+      note: memory in stationary localizations read by gliders; ours is a background region holding the order of
+        two collisions, reused by successive travellers, with exact integrable nulls
+      verdict: differs
+    doi:10.1007/978-3-540-92910-9_8:
+      by: claude-first-read (title/abstract); to be confirmed by DC
+      date: '2026-12-16'
+      note: conservation laws in CA (review)
+      verdict: background
+    doi:10.1007/978-3-642-74554-6_78:
+      by: claude-first-read (title/abstract); to be confirmed by DC
+      date: '2026-12-16'
+      note: thermodynamics of elementary reversible CA
+      verdict: background
+    doi:10.1007/978-4-431-56606-9_10:
+      by: claude-first-read (title/abstract); to be confirmed by DC
+      date: '2026-12-16'
+      note: reversible CA monograph
+      verdict: background
+    doi:10.1007/s11040-026-09569-9:
+      by: claude-first-read (title/abstract); to be confirmed by DC
+      date: '2026-12-16'
+      note: integrable CA over finite fields
+      verdict: background
+    doi:10.1007/s11047-010-9222-0:
+      by: claude-first-read (title/abstract); to be confirmed by DC
+      date: '2026-12-16'
+      note: hierarchy of conservation laws in a CA
+      verdict: background
+    doi:10.1016/0167-2789(90)90188-u:
+      by: claude-first-read (title/abstract); to be confirmed by DC
+      date: '2026-12-16'
+      note: relaxation of elementary reversible CA
+      verdict: background
+    doi:10.1016/0167-2789(90)90190-z:
+      by: claude-first-read (title/abstract); to be confirmed by DC
+      date: '2026-12-16'
+      note: reversible CA and chemical turbulence
+      verdict: background
+    doi:10.1016/0375-9601(92)90585-a:
+      by: claude-first-read (title/abstract); to be confirmed by DC
+      date: '2026-12-16'
+      note: integrable CA construction
+      verdict: background
+    doi:10.1016/b978-0-444-88035-2.50007-9:
+      by: claude-first-read (title/abstract); to be confirmed by DC
+      date: '2026-12-16'
+      note: general review chapter
+      verdict: irrelevant
+    doi:10.1016/j.ins.2012.04.016:
+      by: claude-first-read (title/abstract); to be confirmed by DC
+      date: '2026-12-16'
+      note: local information storage measures in CA
+      verdict: background
+    doi:10.1016/j.tcs.2004.06.011:
+      by: claude-first-read (title/abstract); to be confirmed by DC
+      date: '2026-12-16'
+      note: complexity of reversible CA
+      verdict: background
+    doi:10.1016/j.tcs.2008.01.041:
+      by: claude-first-read (title/abstract); to be confirmed by DC
+      date: '2026-12-16'
+      note: reversible computing and CA survey
+      verdict: background
+    doi:10.1016/s0167-2789(96)00260-6:
+      by: claude-first-read (title/abstract); to be confirmed by DC
+      date: '2026-12-16'
+      note: Boltzmann-type equations for elementary reversible CA
+      verdict: background
+    doi:10.1063/1.3486801:
+      by: DC
+      date: '2026-12-16'
+      note: local storage, transfer and modification at collisions; no order record read back by later particles
+      verdict: differs
+    doi:10.1063/1.4912822:
+      by: claude-first-read (title/abstract); to be confirmed by DC
+      date: '2026-12-16'
+      note: local active information storage in asynchronous CA
+      verdict: background
+    doi:10.1080/03081079.2012.695897:
+      by: claude-first-read (title/abstract); to be confirmed by DC
+      date: '2026-12-16'
+      note: computation in reversible CA
+      verdict: background
+    doi:10.1080/17445760.2022.2052871:
+      by: claude-first-read (title/abstract); to be confirmed by DC
+      date: '2026-12-16'
+      note: Fredkin gates in reversible CA
+      verdict: background
+    doi:10.1109/alife.2013.6602430:
+      by: claude-first-read (title/abstract); to be confirmed by DC
+      date: '2026-12-16'
+      note: synergy-based information modification at collisions
+      verdict: background
+    doi:10.1109/esgco.2014.6847554:
+      by: claude-first-read (title/abstract); to be confirmed by DC
+      date: '2026-12-16'
+      note: measuring local active information storage
+      verdict: background
+    doi:10.1109/icccas.2002.1179003:
+      by: claude-first-read (title/abstract); to be confirmed by DC
+      date: '2026-12-16'
+      note: encryption application
+      verdict: irrelevant
+    doi:10.2172/763243:
+      by: claude-first-read (title/abstract); to be confirmed by DC
+      date: '2026-12-16'
+      note: LANL report on particles and patterns in CA; tools for particle interactions
+      verdict: background
+    doi:10.25088/complexsystems.17.4.321:
+      by: claude-first-read (title/abstract); to be confirmed by DC
+      date: '2026-12-16'
+      note: evolved collision-based logic gates
+      verdict: background
+    doi:10.7551/mitpress/1429.003.0043:
+      by: claude-first-read (title/abstract); to be confirmed by DC
+      date: '2026-12-16'
+      note: evolved CA for logical tasks with particle catalogues; "memory" is a task, not a background record of
+        collision order
+      verdict: background
+    s2:1c41bec073ab502dca9fed92caaaeee546dd5daf:
+      by: claude-first-read (title/abstract); to be confirmed by DC
+      date: '2026-12-16'
+      note: particle simulation with a CA; word match
+      verdict: irrelevant
+    s2:404d5db526a3a2c6acaef7c764492349421dddc3:
+      by: claude-first-read (title/abstract); to be confirmed by DC
+      date: '2026-12-16'
+      note: conservation in Rule 110 binary collisions; no record read later
+      verdict: background
