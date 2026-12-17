@@ -1,5 +1,5 @@
 # ICP Construction Ledger — the node rule (route B), declared and counted
-Version 0.2, 2026-11-26 (v0.1 committed as 7ef6342; changes in Section 11). Scope: the live construction of the quasi-particle line
+Version 0.3, 2026-12-16 (v0.1 committed as 7ef6342; changes in Section 11). Scope: the live construction of the quasi-particle line
 (QP-002, EXPLORE-QP-2, EXPLORE-QP-3). Earlier substrates (Iota Rig v0.2 stochastic laws; the classical reversible
 cellular automata of MIR-REVERSIBLE-*) are out of scope and get their own ledger if they return to use.
 
@@ -77,6 +77,7 @@ dictionary, not a design target.
 | P4 | Known physics is never a reason to choose or change a rule. | P |
 | P5 | The rule is reversible: no two different states of the world are ever sent to the same state. | P |
 | P6 | The state of the world is a set of amplitudes over the nodes' configurations, and a tick is a unitary map (quantum, not plain bits). | P (declared; not derived) |
+| P7 | What is observable is only what a local reader can extract: every observation is a function of the state of a bounded region, read by a reader that is itself part of the substrate. | P (declared, 2026-12-16) |
 
 P5 and P6 were added on 2026-11-26 as step 1 of Section 9 (fixing the premises before re-deriving the node).
 **Why P5.** If information is the substrate, a rule that sends two states to one destroys substrate. The observation
@@ -85,10 +86,19 @@ Cost: the rule has no arrow of time; any arrow must come from the starting state
 **Why P6, and why it is declared.** P1-P5 and the information-first framing do not decide between amplitudes and plain
 reversible bits. Deriving quantum theory is a separate program; folding it into Section 9 would hide an assumption
 instead of counting it. So quantum behaviour is assumed openly, and the scorecard says so (Section 7).
+**Why P7, and why it is declared.** P1-P6 say how the world changes, not what can be known about it. Yet the program
+already leans on a statement about observation in two places: P5's cost (an arrow of time can only come from the
+starting state or from what a reader cannot see), and every record test, in which a record counts only if a later
+local reader can read it back. Leaving that unstated would hide an assumption, as P6 would have. P7 constrains what
+counts as an observation, not the rule: it adds no free choice and no constraint to the Section 9 derivation of the
+node. Cost: no God's-eye observable. A claim about what the world shows must be stated as what some local reader
+could extract; the whole state of the world is never an observation. Whether P7 can be derived from P1-P6 (with P2
+and P3 the obvious candidates) is open.
 
 **In plain terms.** The universe is a grid of tiny bookkeepers. Each one only talks to the ones next to it, keeps
 its own books and nothing else, and we are not allowed to rig the rules to copy textbook physics. Nothing is ever
-erased. And the books are kept in quantum amplitudes: that one we assume, and we say so.
+erased. And the books are kept in quantum amplitudes: that one we assume, and we say so. Last, nobody gets to see the
+whole set of books at once. What you can observe is what you can read from where you stand.
 
 ### 4.1 A principle that follows from the premises
 
@@ -216,7 +226,7 @@ bookkeeping and a hand-drawn slope. We kept the result and threw out the machine
 
 ### 5.5 The count
 
-- Premises: **6** (P1-P6; P6, quantum amplitudes, is declared, not derived). Principle derived from them: **1** (H).
+- Premises: **7** (P1-P7; P6, quantum amplitudes, and P7, local readers, are declared, not derived). Principle derived from them: **1** (H).
 - Rule constants supplied by hand: **2** (mu, theta). One more is fixed and never varied: the edge both-full phase (+1).
 - Structural choices: **5** (two slots; plain switches; tick order and orientation; conservation of full slots; ring).
 - Starting states used: **2** (empty; all-R full).
@@ -291,7 +301,7 @@ trail around an object that something else could slide down.
 
 ## 9. Open decision (the user's)
 
-Re-derive the node and tick from the premises alone (P1-P6 and principle H, with L1-L3 recorded, not required, and
+Re-derive the node and tick from the premises alone (P1-P7, of which P7 bears on observation only, and principle H, with L1-L3 recorded, not required, and
 "simplest" judged by the order in Section 4.3; all fixed on 2026-11-26 as step 1): write down every free choice the premises leave open (number of slots,
 what counts as one exchange, order of operations, the doubly-full phases, the constants) and count them. Outcomes:
 (a) the borrowed Dirac node is the simplest choice, so C1-C4 move from O to D and the Dirac clock law becomes a
@@ -320,3 +330,6 @@ docs/HANDOFF_FILLED_VACUUM_2026-11-25.md (fork a); README.md ("declared and coun
   (reversible) and P6 (quantum amplitudes, declared); homogeneity H derived from P3 (Section 4.1); mirror, time
   reversal and full-slot conservation recorded as labels L1-L3, not premises (Section 4.2); the simplicity order fixed
   before any derivation (Section 4.3). Quantum row of the scorecard now points to P6. The C-piece tally is unchanged.
+- **v0.3** (2026-12-16): added P7, local readers (declared), by the user's decision, from the ICP candidate wording in
+  docs/ICP_BRIDGE_STATEMENTS.md. It states openly the observation assumption that P5's cost and every record test
+  already used. Premise count 6 -> 7 (Section 5.5). The C-piece tally is unchanged.

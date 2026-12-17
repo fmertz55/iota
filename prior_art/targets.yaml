@@ -259,6 +259,35 @@ targets:
       - "doi:10.1063/1.3486801"
       - "doi:10.1007/978-3-540-92910-9_58"
 
+  - id: ARROW
+    title: Order records and the loss of initial-state information share one cause in reversible cellular automata
+    gate: true
+    statement: >
+      Across many reversible second-order cellular automata, the rules whose particle collisions leave a record of
+      collision order in the background are the same rules in which a local observer loses the ability to tell apart
+      different initial states, while integrable rules keep no order records and retain initial-state information
+      locally. The strength of the order record and the rate of local loss of initial-state information are correlated
+      across rules, beyond what damage spreading explains. Records of the past and the arrow of time from
+      coarse-graining are two signatures of the same broken integrability.
+    context: >
+      Thermalization and its absence in integrable systems; generalized Gibbs ensembles; integrability breaking;
+      Loschmidt echo and irreversibility in reversible dynamics; coarse-grained entropy production; memory of initial
+      conditions; records and the thermodynamic arrow of time; Rule 54 and its deformations.
+    queries:
+      - thermalization reversible cellular automaton integrability breaking
+      - rule 54 cellular automaton thermalization relaxation
+      - memory of initial conditions integrable versus chaotic cellular automata
+      - coarse-grained entropy growth reversible cellular automaton
+      - Loschmidt echo irreversibility deterministic reversible dynamics
+      - records of the past arrow of time thermodynamics memory
+      - generalized Gibbs ensemble classical integrable cellular automaton
+    seeds:
+      - "arxiv:2106.01292"
+      - "arxiv:2603.25424"
+      - "title:Integrability breaking in the Rule 54 cellular automaton"
+      - "title:Exact thermalization dynamics in the Rule 54 quantum cellular automaton"
+      - "title:Memory systems, computation, and the second law of thermodynamics"
+
 # ---------------------------------------------------------------------------------------------
 # Claims in evidence/claims.yaml are added automatically as targets.
 # Gated when their status starts with "supported" (gate_status_pattern), unless overridden.

@@ -1,6 +1,65 @@
 # Prior-art verdicts. Scope is a target id, or '*' for every target.
 # Verdicts: same, generalizes, special_case, differs, background, irrelevant
 verdicts:
+  ARROW:
+    arxiv:1905.10391:
+      by: claude-first-read (title/abstract); to be confirmed by DC
+      date: '2026-12-17'
+      note: local coarse-graining of partitioned CA; method context
+      verdict: background
+    arxiv:2109.09709:
+      by: claude-first-read (title/abstract); to be confirmed by DC
+      date: '2026-12-17'
+      note: arrow of time from a macroscopic view of a chaotic reversible partitioned CA (second law, causal Markov structure);
+        one model, no order records, no integrable contrast, no cross-rule link. Closest on the arrow side; bridge to reproduce
+      verdict: differs
+    arxiv:2603.22439:
+      by: claude-first-read (title/abstract); to be confirmed by DC
+      date: '2026-12-17'
+      note: damage-spreading transition in irreversible deterministic CA; context for the damage-spreading control, not reversible
+        records
+      verdict: background
+    doi:10.1007/978-3-642-74554-6_78:
+      by: claude-first-read (title/abstract); to be confirmed by DC
+      date: '2026-12-17'
+      note: 'Takesue: thermodynamic behaviour of elementary reversible CA; known physics for the M2 positive control (which
+        reversible rules thermalize)'
+      verdict: background
+    doi:10.1007/bf01044442:
+      by: claude-first-read (title/abstract); to be confirmed by DC
+      date: '2026-12-17'
+      note: 'Takesue: ergodic properties of elementary reversible CA; bridge for M2 (which rules thermalize)'
+      verdict: background
+    doi:10.1103/physrevlett.59.2499:
+      by: claude-first-read (title/abstract); to be confirmed by DC
+      date: '2026-12-17'
+      note: 'Takesue: canonical distributions in reversible CA with additive conserved quantities; bridge for M2 (thermalization
+        in RCA)'
+      verdict: background
+    doi:10.13097/archive-ouverte/unige:96244:
+      by: claude-first-read (title/abstract); to be confirmed by DC
+      date: '2026-12-17'
+      note: maximum-entropy methods thesis; matched words
+      verdict: background
+    doi:10.5281/zenodo.17943544:
+      by: claude-first-read (title/abstract); to be confirmed by DC
+      date: '2026-12-17'
+      note: 'argues bijective dynamics cannot make distinctions persistently operative without irreversible coarse-graining;
+        SHADOW/REACH show operative records under bijective rules once readers are local (P7 supplies the coarse-graining).
+        DC should read: a conceptual counterpoint'
+      verdict: differs
+    doi:10.5281/zenodo.19611259:
+      by: claude-first-read (title/abstract); to be confirmed by DC
+      date: '2026-12-17'
+      note: conceptual framework for the arrow of time from information conservation; no lattice model, no records across
+        rules
+      verdict: background
+    doi:10.5281/zenodo.24112839:
+      by: claude-first-read (title/abstract); to be confirmed by DC
+      date: '2026-12-17'
+      note: proposes irreversibility as a fundamental law (semigroup); the opposite premise to P5; no CA records, no cross-rule
+        test
+      verdict: background
   BREAK:
     arxiv:1311.4297:
       by: claude-first-read (title/abstract); to be confirmed by DC
@@ -10,8 +69,7 @@ verdicts:
     arxiv:2603.25424:
       by: DC
       date: '2026-12-16'
-      note: integrability-preserving quantum and stochastic deformations of RCA54; not deterministic integrability
-        breaking
+      note: integrability-preserving quantum and stochastic deformations of RCA54; not deterministic integrability breaking
       verdict: background
     doi:10.1007/978-3-642-74554-6_78:
       by: claude-first-read (title/abstract); to be confirmed by DC
@@ -227,8 +285,8 @@ verdicts:
     doi:10.1088/1367-2630/18/9/093020:
       by: claude-first-read (title/abstract); to be confirmed by DC
       date: '2026-12-16'
-      note: quantum process-matrix framework for indefinite causal order; operational order of events, not a classical
-        lattice record of collision order
+      note: quantum process-matrix framework for indefinite causal order; operational order of events, not a classical lattice
+        record of collision order
       verdict: background
     doi:10.1088/1367-2630/aab29e:
       by: claude-first-read (title/abstract); to be confirmed by DC
@@ -263,8 +321,7 @@ verdicts:
     doi:10.1111/j.1467-9590.2005.00320.x:
       by: claude-first-read (title/abstract); to be confirmed by DC
       date: '2026-12-16'
-      note: 'order invariance of integrable soliton collisions from Yang-Baxter: the known integrable case, our
-        C1 control'
+      note: 'order invariance of integrable soliton collisions from Yang-Baxter: the known integrable case, our C1 control'
       verdict: special_case
     doi:10.1142/9789812795533_0008:
       by: claude-first-read (title/abstract); to be confirmed by DC
@@ -310,8 +367,8 @@ verdicts:
     arxiv:2610.34428:
       by: claude-first-read (title/abstract); to be confirmed by DC
       date: '2026-12-16'
-      note: persistent link records biasing later use in an optical network; a record that shapes future input,
-        not a CA order record
+      note: persistent link records biasing later use in an optical network; a record that shapes future input, not a CA order
+        record
       verdict: background
     doi:10.1007/978-3-540-79709-8_21:
       by: claude-first-read (title/abstract); to be confirmed by DC
@@ -321,8 +378,8 @@ verdicts:
     doi:10.1007/978-3-540-92910-9_58:
       by: DC
       date: '2026-12-16'
-      note: memory in stationary localizations read by gliders; ours is a background region holding the order of
-        two collisions, reused by successive travellers, with exact integrable nulls
+      note: memory in stationary localizations read by gliders; ours is a background region holding the order of two collisions,
+        reused by successive travellers, with exact integrable nulls
       verdict: differs
     doi:10.1007/978-3-540-92910-9_8:
       by: claude-first-read (title/abstract); to be confirmed by DC
@@ -437,8 +494,8 @@ verdicts:
     doi:10.7551/mitpress/1429.003.0043:
       by: claude-first-read (title/abstract); to be confirmed by DC
       date: '2026-12-16'
-      note: evolved CA for logical tasks with particle catalogues; "memory" is a task, not a background record of
-        collision order
+      note: evolved CA for logical tasks with particle catalogues; "memory" is a task, not a background record of collision
+        order
       verdict: background
     s2:1c41bec073ab502dca9fed92caaaeee546dd5daf:
       by: claude-first-read (title/abstract); to be confirmed by DC
