@@ -76,8 +76,12 @@ ICP_BRIDGE_STATEMENTS.md Section 4, and the paper's headline reverts to ORDER/BR
    counterpoint). Bridges to reproduce: Takesue 1987/1989 (which reversible CA thermalize).
 2. **Design pilot (outcome-free).** Build candidates 1–3 on the radius-r engine (rad2.py). Pilot them on RCA54, RCA201
    and radius-1 classes outside the 15 testable ones. Apply the selection rule and report.
+   **Status 2026-12-17:** pilot 1 (candidates 1–3): none passed; RCA54 forgets matched starts locally (a bridge:
+   Klobas & Bertini 2021). Pilot 2 (candidate 4, drift memory; user: "explore the alternative before calling it
+   quits"): passed all four checks; it is A. output/minimal_realization/EXPLORE-ARROW-PILOT/NOTES.md.
 3. **Contract and lay version.** Write ARROW-001 with the chosen A, starts, window, T, seeds and thresholds. You review
    it and approve.
+   **Status 2026-12-17:** draft v0.1 at docs/ICP_MIR_REVERSIBLE_ARROW_001_CONTRACT.md, smoke-tested on controls only.
 4. **Foundation checks, in parallel:**
    - **SIZE-001** (own small contract): rerun the order measure at 2N and 4N on a fixed subset of classes.
    - **RCA201 integrability:** published (Bobenko et al. 1993; Prosen 2021). Check that our second-order 5 is their

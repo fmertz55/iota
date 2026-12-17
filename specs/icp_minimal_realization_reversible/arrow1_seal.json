@@ -1,0 +1,14 @@
+{
+ "tag": "mir-reversible-arrow-001-v0.1-frozen",
+ "files": {
+  "docs/ICP_MIR_REVERSIBLE_ARROW_001_CONTRACT.md": "5b4a8ace3239d3fb405b4cc01d127a7034735aedc297ac620dcf5edc09550313",
+  "src/minimal_realization_reversible/arrow1.py": "3f2d619666a6296c2a134c7da9eb236607df34fc9086a808ddb51fd60ce7a378",
+  "src/minimal_realization_reversible/arrow_pilot.py": "71b6c8fa4b4f1d21dff35bc7b259cae289c5b3d8239f42d4f54645f856561542",
+  "src/minimal_realization_reversible/arrow_pilot2.py": "99bf67da9ef6143673493326ebfd23d0f401b49bc2cb13c0501f75ede648bd9b",
+  "src/minimal_realization_reversible/stress1_verdicts.py": "d26357d2279714ba85d17ab2a47e03f02f3b62345de540674e06aa587a037d61",
+  "src/minimal_realization_reversible/fam2.py": "06fd7a8c40519a1dae9f9b95e8317a23d34d918b3fa36b9963ddc512291ed15c",
+  "output/minimal_realization/MIR-REVERSIBLE-STRESS-001/RESULT.json": "505c48969184d0240af8a1be7e883f6dcb5125b4de45b802abcf11f1d7320896",
+  "output/minimal_realization/MIR-REVERSIBLE-FORM-002/RESULT.json": "a0b385640aebf85d2e55f86197fdcf437d3ce32ce16a432047af8676ba8c4580",
+  "output/minimal_realization/EXPLORE-ARROW-PILOT/pilot2_rules.json": "66d69a68cb3620347478d547983a6554e611697995586afc1e6cabe0dc8905b9"
+ }
+}
