@@ -17,11 +17,11 @@ whether it supports the idea or not. Failed and invalid runs stay in the record 
 | Paper | Status | Read |
 |---|---|---|
 | **The Shadow Knows: Interaction Records That Outlive Their Carriers in Reversible Second-Order Cellular Automata** | Submitted to *Complex Systems* (Nov 2026) | [PDF](shadow_paper/complex_systems/clark_shadow_complexsystems.pdf) · [source](shadow_paper/complex_systems/clark_shadow_complexsystems.tex) |
-| **The Constrained Future: A Testable Information-Constraint Principle for Persistent Organization** (the ICP) | Submitted to *BioSystems* (Hypothesis article, Nov 2026) | [PDF](https://github.com/fmertz55/ICP/blob/main/output/pdf/icp_biosystems_revision_r1.pdf) · [plain-language companion](https://github.com/fmertz55/ICP/blob/main/output/pdf/how_the_past_changes_what_can_happen_next.pdf) (written for the earlier, longer version) · [ICP repository](https://github.com/fmertz55/ICP) |
+| **The Constrained Future: Testing an Information-Constraint Principle for Persistence Across Carrier Replacement** (the ICP) | Under review at *BioSystems* (Hypothesis article, revised Dec 2026) | [PDF](https://github.com/fmertz55/ICP/blob/main/output/pdf/icp_biosystems_revision_r2.pdf) · [plain-language companion](https://github.com/fmertz55/ICP/blob/main/output/pdf/how_the_past_changes_what_can_happen_next.pdf) (written for the earlier, longer version) · [ICP repository](https://github.com/fmertz55/ICP) |
 | **Quantum-Dirac operational role construction** | Manuscript | [PDF](output/pdf/quantum_dirac_operational_role_manuscript.pdf) · [lay companion](output/pdf/quantum_dirac_layperson_companion.pdf) · [details](quantum_dirac_paper/README.md) |
 | **Constraint transport in the Iota lattice** | Earlier manuscript, not under submission | [PDF](output/pdf/iota_constraint_transport_biosystems.pdf) |
 
-Submitted papers are preprints: not yet peer reviewed.
+Submitted papers are preprints: not yet accepted for publication.
 
 ### The shadow, in plain language
 
@@ -89,7 +89,8 @@ Iota Rig is an open, automation-first experimental program for an
 information-first, finite-local approach to physics. Its current stochastic
 lattice implementation is a candidate computational research model, not an
 established physical substrate or living system. The BioSystems manuscript uses
-it as an artificial-life application focused on organizational persistence.
+it as an illustration from a companion artificial-life study, not as
+independent validation.
 The repository is both the lab and the live record of the investigation:
 definitions, laws, experiments, negative results, evidence, and interpretations
 are intended to evolve together without erasing their history.
