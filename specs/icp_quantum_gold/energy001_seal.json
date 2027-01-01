@@ -1,0 +1,23 @@
+{
+  "docs/ICP_ENERGY_001_CONTRACT.md": "a3e7fab7ac271c47be5ac009fa646dd2dad57427d7e32564ab695850677f0b68",
+  "output/quantum_gold/ENERGY-001/stage_a/calibration.py": "49239e155f5fe99620668fb33dc743694967e172127b4739f0ed2fbbe8e6fc77",
+  "output/quantum_gold/ENERGY-001/stage_a/census.py": "c1b68fae308a02d69921b455dd71319238f73063e7aeff0c030d93e492d927c9",
+  "output/quantum_gold/ENERGY-001/stage_a/free_comparison.csv": "82ea416ba2367edd8d4d2a79d6c8789bfd80461b119c756f049ae07e3e26365a",
+  "output/quantum_gold/ENERGY-001/stage_a/manifest.csv": "9dc127b1fc482453a6be8c52f2146ac4610e0bfbc3c969f0af1cb42b3ee623fe",
+  "output/quantum_gold/ENERGY-001/stage_a/motions.py": "4f10192d0940f5b3189c85f6e716e22b5b66a22cf2748ce273b29d86a5f27caa",
+  "output/quantum_gold/ENERGY-001/stage_a/overlap.py": "9813cf4f1808a2a3fc827cab9b1fa2b6541cba88c8289237b6a9bd21346e87b1",
+  "output/quantum_gold/ENERGY-001/stage_a/packets.py": "83708f0d9882a4a9edb7079b24ae418096bd062c57f4fdff38255eb15ddc893f",
+  "output/quantum_gold/ENERGY-001/stage_b/controls.csv": "f0c0cde0f9eeb7fec903fabb509ece801e54ab266ffc90342161771737953e90",
+  "output/quantum_gold/ENERGY-001/stage_b/sham.csv": "b42040aa338ce25be7b90c338c2cc37d122a48443f94f142a4ff0a01819bcbf4",
+  "output/quantum_gold/ENERGY-001/stage_b/valid.log": "1e1952c6b95853c9f24beb73cce2396680ad511796b01c2b58b20777ac3dbe37",
+  "src/quantum_gold/energy001/build.sh": "f7655a561f00542610a6b96f08f11fa00769a4172bec6e4a3ff4787d49767ff4",
+  "src/quantum_gold/energy001/calibrate.py": "bddea91ae5d4fb627cd9a9169cf1376f9d2a172eaa8a5bbb77c67646ac8e7f86",
+  "src/quantum_gold/energy001/detector.py": "7fd9ca4b1d516add9f4692253f511edcca3222fe54dec19cdc3a17cd9982b33b",
+  "src/quantum_gold/energy001/kernel.py": "149eae371c38d7464a2ffe6fa8f61336e0b7b63084ce6459bf37d442978c2c7a",
+  "src/quantum_gold/energy001/run.py": "51bd62c46531d184bb29deffb47c2e0c3c1a1fd8fe4b798899e721a64d5f481e",
+  "src/quantum_gold/energy001/score.py": "d84a2ac817a38f5b3ded28784c9788d77a1a19f03e886eb2afd112aa02b3022a",
+  "src/quantum_gold/energy001/sham.py": "9d22fc73b253710920222a6788194735b2ba1ce0a0376f9de5ca9011c3b7c508",
+  "src/quantum_gold/energy001/validation.py": "ff4d28921a054f5add43d4a4dcb7dca622507150a9b699a6a0445b2d71cf89a5",
+  "src/quantum_gold/energy001/walk.cpp": "e56cd5cdaa8e8fe3543fefe4feaa5ec096d9512e761a494fdf2b3bddd0d6da3b",
+  "src/quantum_gold/qp002.py": "f973dd578d299f3f8f719fd509d5c0d52948dd90155737510fb871dd35b7c9b5"
+}
