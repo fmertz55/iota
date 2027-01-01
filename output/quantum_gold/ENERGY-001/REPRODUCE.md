@@ -40,3 +40,12 @@ The full-buffer run.py is the frozen reference and is imported by the streaming 
 - The exclusive partition sums wide_free, pair_continuum, node, edgeP, edgeM and unresolved. The three-free and node-plus-single target probabilities are separate measurements. They cannot be added to the partition. The broad pair continuum is the orthogonal remainder inside the specified aperture. It can include ordinary scattering, detector misses and transient proximity.
 - The target field in receiver is the absolute weight on the tested capture channel. The mass field in three is its reciprocal three-free counterpart. Select the field for the arm under test. Signed clocks, positions and propagation comparisons reported on resolved support are conditional diagnostics. Tiny weights can yield accurate conditional clocks without passing a gate. Persistence is the normalized two-readout overlap for the node channel, including in release runs. Only capture uses it as a gate.
 - The score script computes the predeclared thresholds and ring-size replication. The report script flattens the records, checks accounting, and groups the score outputs by the immutable candidate IDs. A missing result is untested. A small target probability constrains the nominated channel and packet family. It gives no general no-go theorem for all three-body processes.
+
+## Checking the archived outcome
+
+From the repository root, run the following checks without repeating the simulation. The audit reads the raw JSON, rebuilds the expected arms from the manifest and compares probabilities, clocks, thresholds and normalization with the reported verdict. This is specific to the archived outcome and separate from the prospective score code.
+
+```sh
+(cd output/quantum_gold/ENERGY-001/stage_b && sha256sum -c SHA256SUMS)
+python3 src/quantum_gold/energy001/audit_results.py
+```
