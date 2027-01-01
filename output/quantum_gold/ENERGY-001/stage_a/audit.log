@@ -1,0 +1,117 @@
+parent V1-4, HELD, LAW, SPREAD, SIZE pass 1.3323669167515802e-09 3.56574185332117e-15 2.1318042613912724e-08 1.3248764820990705e-07
+  N  ticks          D  full_vector_GiB  max_block  vector_MiB  block_core_MiB  max_contributions
+768    192  602800640         8.982430     784898   11.976593      143.719116       925901783040
+960    240 1177805440        17.550669    1226882   18.720734      224.648804      2261386444800 
+34 x sum 108367799746560
+setting  fail                                       
+0                                                       9
+         free_overlap|pair_overlap                      1
+         free_overlap|unresolved_change                 2
+         no_interior_positive_zero_winding_root         1
+         unresolved_change                              2
+1                                                       8
+         free_overlap|unresolved_change                 2
+         no_interior_positive_zero_winding_root         2
+         pair_overlap                                   1
+         unresolved_change                              2
+2                                                       8
+         free_overlap|unresolved_change                 2
+         no_interior_positive_zero_winding_root         3
+         unresolved_change                              2
+3                                                       5
+         free_overlap|pair_overlap                      1
+         free_overlap|pair_overlap|unresolved_change    2
+         free_overlap|unresolved_change                 3
+         no_interior_positive_zero_winding_root         4
+4                                                       3
+         free_overlap                                   1
+         free_overlap|unresolved_change                 4
+         no_interior_positive_zero_winding_root         5
+         pair_overlap                                   2
+5                                                       2
+         free_overlap                                   2
+         free_overlap|unresolved_change                 3
+         no_interior_positive_zero_winding_root         6
+         pair_overlap                                   2
+dtype: int64
+ setting  m         role  transfer  relative_motion  same_K_gap  gap_fraction  near_free_gap    gain_R    gap_R
+       0  5      reserve  0.792182         0.739483    0.052699      0.066524       0.052699  5.354555 0.356204
+       0  6      reserve  0.981313         0.930456    0.050858      0.051826       0.050858  6.632940 0.343759
+       0  7 confirmation  1.170877         1.120292    0.050586      0.043203       0.050586  7.914248 0.341921
+       0  8  development  1.360124         1.308175    0.051950      0.038195       0.051950  9.193416 0.351142
+       0  9 confirmation  1.548412         1.493162    0.055250      0.035682       0.055250 10.466100 0.373449
+       0 10      reserve  1.734971         1.673792    0.061179      0.035262       0.061179 11.727098 0.413526
+       0 11      reserve  1.918638         1.847418    0.071220      0.037120       0.071220 12.968548 0.481393
+       0 12      reserve  2.097367         2.008552    0.088816      0.042346       0.088816 14.176624 0.600327
+       0 13      reserve  2.267111         2.142999    0.124112      0.054744       0.124112 15.323960 0.838901
+       1  5      reserve  0.852996         0.685304    0.167692      0.196592       0.092875  5.765610 1.133475
+       1  6      reserve  1.039061         0.877356    0.161706      0.155627       0.087283  7.023273 1.093008
+       1  7 confirmation  1.227611         1.066831    0.160780      0.130969       0.084860  8.297724 1.086749
+       1  8  development  1.417775         1.252679    0.165097      0.116448       0.085190  9.583094 1.115928
+       1  9 confirmation  1.609087         1.433471    0.175616      0.109140       0.088236 10.876213 1.187030
+       1 10      reserve  1.801324         1.606720    0.194604      0.108034       0.094295 12.175591 1.315374
+       1 11      reserve  1.994489         1.767417    0.227072      0.113850       0.103977 13.481240 1.534834
+       1 12      reserve  2.188903         1.903114    0.285789      0.130563       0.118071 14.795336 1.931721
+       2  5      reserve  0.886921         0.654807    0.232115      0.261708       0.025665  5.994919 1.568920
+       2  6      reserve  1.071275         0.847547    0.223727      0.208842       0.024121  7.241009 1.512228
+       2  7 confirmation  1.259257         1.036857    0.222400      0.176612       0.023450  8.511632 1.503259
+       2  8  development  1.449934         1.221568    0.228366      0.157501       0.023536  9.800465 1.543582
+       2  9 confirmation  1.642934         1.399972    0.242962      0.147883       0.024367 11.104996 1.642237
+       2 10      reserve  1.838343         1.568948    0.269395      0.146542       0.026017 12.425811 1.820905
+       2 11      reserve  2.036815         1.721881    0.314934      0.154621       0.028632 13.767338 2.128719
+       2 12      reserve  2.240003         1.840328    0.399675      0.178426       0.032358 15.140736 2.701502
+       3  6      reserve  0.788123         0.606480    0.181643      0.230475       0.181643  5.327120 1.227770
+       3  7 confirmation  0.951982         0.761246    0.190737      0.200357       0.190737  6.434684 1.289236
+       3  8  development  1.116537         0.910998    0.205539      0.184086       0.205539  7.546947 1.389290
+       3  9 confirmation  1.279381         1.050506    0.228874      0.178895       0.228874  8.647651 1.547019
+       3 10      reserve  1.438085         1.171550    0.266536      0.185341       0.266536  9.720373 1.801580
+       4  6 confirmation  1.004323         0.422772    0.581551      0.579048       0.297428  6.788467 3.930850
+       4  7 confirmation  1.172365         0.560709    0.611656      0.521728       0.293297  7.924305 4.134335
+       4  8  development  1.346405         0.683175    0.663230      0.492593       0.293875  9.100685 4.482938
+       5  6 confirmation  1.125739         0.312255    0.813484      0.722622       0.082132  7.609150 5.498540
+       5  7  development  1.296166         0.438133    0.858033      0.661978       0.080875  8.761105 5.799659
+both sizes          plus  nearest
+setting               
+0           0        0
+1           0        0
+2           0        0
+3           0        0
+4           0        0
+5           2        0
+768 centers passing 35
+                                       min                 max
+input_hardcore_norm_sq    0.99999999963775                   1
+input_C2_1                            0.75    0.75000000009056
+joint_rms                 0.08299607524988     0.1156904109771
+resolution                0.14794547946246    0.14794547946246
+gain_R                     5.3271200318332     15.323960204147
+wrap_margin                             58                  91
+grid_phase_miss        0.00010056305489198  0.0070332851954779
+near_free_gap             0.02344975683262    0.29742810474146
+max_pairwise_initial   1.1928853546501e-15 5.9337503101591e-10
+_wrap_tail 2.9926663892422126e-16
+_early_tail 0.000151839817153
+_out_window 0.0001043885275291
+_speed_check 9.992007221626409e-16
+_meet_center 0.920235768948498
+_width_w 0.0585327543784001
+max template balance 0.0075752222184344 min template ratio 5.31218499005843
+960 centers passing 35
+                                       min                 max
+input_hardcore_norm_sq    0.99999999977178                   1
+input_C2_1                            0.75    0.75000000005706
+joint_rms                0.066418239073854   0.092502003966739
+resolution                0.11835838356997    0.11835838356997
+gain_R                     6.6587875188219     19.154626578065
+wrap_margin                             76                 113
+grid_phase_miss        0.00019483758091815  0.0058366641741346
+near_free_gap             0.02344975683262    0.29742810474146
+max_pairwise_initial   9.2677471448224e-16 3.5859021835051e-10
+_wrap_tail 2.991867438713817e-16
+_early_tail 0.0001137868268505
+_out_window 9.075814798630291e-05
+_speed_check 1.7763568394002505e-15
+_meet_center 0.8373745647839304
+_width_w 0.0468302822734408
+max template balance 0.0048676528239623 min template ratio 6.646817608419955
+max pairwise selected 5.93375031015915e-10

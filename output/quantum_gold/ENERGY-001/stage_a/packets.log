@@ -1,0 +1,72 @@
+block 3.9449061234238034e-15
+768 0.35 0.3 modes CacheInfo(hits=775, misses=323, maxsize=None, currsize=323)
+960 0.35 0.3 modes CacheInfo(hits=728, misses=373, maxsize=None, currsize=373)
+768 0.35 0.6 modes CacheInfo(hits=675, misses=302, maxsize=None, currsize=302)
+960 0.35 0.6 modes CacheInfo(hits=631, misses=347, maxsize=None, currsize=347)
+768 0.35 0.8 modes CacheInfo(hits=674, misses=305, maxsize=None, currsize=305)
+960 0.35 0.8 modes CacheInfo(hits=626, misses=352, maxsize=None, currsize=352)
+768 0.65 0.3 modes CacheInfo(hits=380, misses=232, maxsize=None, currsize=232)
+960 0.65 0.3 modes CacheInfo(hits=352, misses=259, maxsize=None, currsize=259)
+768 0.65 0.6 modes CacheInfo(hits=186, misses=180, maxsize=None, currsize=180)
+960 0.65 0.6 modes CacheInfo(hits=173, misses=194, maxsize=None, currsize=194)
+768 0.65 0.8 modes CacheInfo(hits=93, misses=151, maxsize=None, currsize=151)
+960 0.65 0.8 modes CacheInfo(hits=86, misses=158, maxsize=None, currsize=158)
+setting                5.000000e+00
+m                      1.300000e+01
+N                      9.600000e+02
+in_width_w             5.853275e-02
+in_width_k             6.250000e-02
+in_mean_w              2.463184e+00
+in_mean_velocity       9.366056e-01
+in_sigma_x             1.000625e+01
+in_center              1.120000e+02
+in_out_window          8.261981e-05
+in_wrap_tail           1.652432e-16
+in_early_tail          8.549908e-05
+in_meet_center         6.448343e-01
+in_meet_sd             1.028783e+01
+in_speed_check         1.221245e-15
+ref_width_w            7.100243e-03
+ref_width_k            6.250000e-02
+ref_mean_w             7.098567e-01
+ref_mean_velocity      1.734723e-18
+ref_sigma_x            1.008600e+01
+ref_center             8.881784e-16
+ref_out_window         1.043885e-04
+ref_wrap_tail          1.289785e-16
+ref_early_tail         1.518398e-04
+ref_meet_center        8.881784e-16
+ref_meet_sd            1.860941e+01
+ref_speed_check        1.436929e-17
+out_width_w            5.853190e-02
+out_width_k            6.250000e-02
+out_mean_w             2.623567e+00
+out_mean_velocity      9.365920e-01
+out_sigma_x            1.002018e+01
+out_center             1.120000e+02
+out_out_window         8.527565e-05
+out_wrap_tail          2.992666e-16
+out_early_tail         9.436854e-05
+out_meet_center        9.142713e-01
+out_meet_sd            1.141319e+01
+out_speed_check        1.443290e-15
+eig_error              5.432412e-16
+count_K                1.230000e+02
+pair_P_gt32            1.495650e-04
+pair_P_gt64            2.841231e-08
+pair_mean_gap          3.645666e+00
+bound_width_w          5.619279e-02
+bound_width_k          6.250000e-02
+bound_mean_w           2.659215e+00
+bound_mean_velocity    8.991855e-01
+bound_sigma_x          1.007168e+01
+bound_center           1.080000e+02
+bound_out_window       1.883331e-07
+bound_wrap_tail        2.908403e-16
+bound_early_tail       1.944801e-07
+bound_meet_center      9.202358e-01
+bound_meet_sd          1.134011e+01
+bound_speed_check      1.776357e-15
+joint_rms              1.156904e-01
+template_balance       7.575222e-03
+template_change        2.262695e+00

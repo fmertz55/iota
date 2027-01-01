@@ -1,0 +1,33 @@
+lift max lift           6.206335e-17
+leakage        0.000000e+00
+unitary        2.220446e-16
+colour         0.000000e+00
+translation    6.206335e-17
+mirror         6.206335e-17
+reverse        1.241267e-16
+time_square    0.000000e+00
+lower1         0.000000e+00
+lower2         0.000000e+00
+dtype: float64
+one-particle checks 3.1622302731481e-14 1.2212453270876722e-15
+calibrated 128 0.35 0.3
+calibrated 128 0.35 0.6
+calibrated 128 0.35 0.8
+calibrated 128 0.65 0.3
+calibrated 128 0.65 0.6
+calibrated 128 0.65 0.8
+calibrated 256 0.35 0.3
+calibrated 256 0.35 0.6
+calibrated 256 0.35 0.8
+calibrated 256 0.65 0.3
+calibrated 256 0.65 0.6
+calibrated 256 0.65 0.8
+                error stable             P_edge spectral_isolation  mean_gap
+                  max    sum size           max                min       max
+C2 sign                                                                     
+0   1    1.865175e-14    102  102  3.004835e-14           0.023610  4.301972
+4  -1    4.440892e-15    102  102  5.650649e-14           0.042249  4.581633
+    1    6.772360e-15    102  102  5.650649e-14           0.042249  4.581633
+Empty DataFrame
+Columns: [N, mu, theta_pi, m, C2, sign, omega, mean_gap, P_edge, spectral_isolation, P_gt32, P_gt48, P_gt64, N_small, omega_small, mean_gap_small, P_edge_small, spectral_isolation_small, P_gt32_small, P_gt48_small, P_gt64_small, reference_abs, error, stable]
+Index: []
